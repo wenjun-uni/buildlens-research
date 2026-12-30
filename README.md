@@ -1,6 +1,21 @@
 # BuildLens
 
+![BuildLens](showcase/cover.svg)
+
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/buildlens-research/actions/workflows/checks.yml) · [操作动图](showcase/demo.gif) · [发布版本](https://github.com/wenjun-uni/buildlens-research/releases)
+
 从一个具体麻烦出发，查公开资料，比较别人做过的工具，再写下可验证的小实验。例如，会议结束后，谁来区分已经承诺的任务和仍在讨论的提议？可以先在研究台查找现有做法，再用灵感雷达设计一份可交给同事试用的样稿。
+
+![BuildLens · 示例画面](showcase/preview.png)
+
+<details>
+<summary>展开查看实际操作</summary>
+
+查看本地案例并进行报价试算。
+
+![展开查看实际操作](showcase/demo.gif)
+
+</details>
 
 仓库保留两套可以分别运行的界面。建议先从 **Desktop 3.2** 开始。
 
@@ -51,3 +66,11 @@ npm start
 Desktop 提供 650 条带来源链接的精选参考记录。Ideas 使用缩减后的开源工具样本和示例图，YC 索引默认为空。公开资料来自不同时间，使用前请核实原文。第三方软件和索引的授权说明分别见 [Desktop](desktop/THIRD-PARTY-NOTICES.txt) 和 [Ideas](ideas/THIRD-PARTY-NOTICES.txt)。
 
 已在 Apple Silicon Mac、Node.js 22.23 环境用锁定依赖分别完成构建，并在隔离目录与临时端口验证两个首页能在 Chrome 中显示。未连接付费模型或验证外部信息源。
+
+## 相关项目
+
+[BuildLens New Tab](https://github.com/wenjun-uni/buildlens-new-tab) · [Learn by Building](https://github.com/wenjun-uni/learn-by-building) · [作品目录](https://github.com/wenjun-uni/wenjun-uni)
+
+## 许可范围
+
+本项目的原创代码采用 [MIT 许可](LICENSE)。上游代码、第三方数据、素材和商标分别遵循原有条款。
