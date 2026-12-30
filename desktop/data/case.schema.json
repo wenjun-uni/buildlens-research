@@ -1,0 +1,782 @@
+{
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 96
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "by": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "checkedAt": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 220
+    },
+    "verdict": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 900
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "observed",
+            "author",
+            "reported",
+            "analysis",
+            "unknown"
+          ]
+        },
+        "refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-L]$"
+          },
+          "minItems": 0,
+          "maxItems": 12,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "text",
+        "kind",
+        "refs"
+      ],
+      "additionalProperties": false
+    },
+    "constraint": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 600
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-L]$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://[^\\s]+$",
+            "maxLength": 2048
+          },
+          "at": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 600
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "url",
+          "at"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 12,
+      "uniqueItems": true
+    },
+    "sections": {
+      "type": "object",
+      "properties": {
+        "creator": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 900
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "observed",
+                "author",
+                "reported",
+                "analysis",
+                "unknown"
+              ]
+            },
+            "refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-L]$"
+              },
+              "minItems": 0,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "text",
+            "kind",
+            "refs"
+          ],
+          "additionalProperties": false
+        },
+        "pain": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 900
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "observed",
+                "author",
+                "reported",
+                "analysis",
+                "unknown"
+              ]
+            },
+            "refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-L]$"
+              },
+              "minItems": 0,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "text",
+            "kind",
+            "refs"
+          ],
+          "additionalProperties": false
+        },
+        "insight": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 900
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "observed",
+                "author",
+                "reported",
+                "analysis",
+                "unknown"
+              ]
+            },
+            "refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-L]$"
+              },
+              "minItems": 0,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "text",
+            "kind",
+            "refs"
+          ],
+          "additionalProperties": false
+        },
+        "solution": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 900
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "observed",
+                "author",
+                "reported",
+                "analysis",
+                "unknown"
+              ]
+            },
+            "refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-L]$"
+              },
+              "minItems": 0,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "text",
+            "kind",
+            "refs"
+          ],
+          "additionalProperties": false
+        },
+        "stack": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 900
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "observed",
+                "author",
+                "reported",
+                "analysis",
+                "unknown"
+              ]
+            },
+            "refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-L]$"
+              },
+              "minItems": 0,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "text",
+            "kind",
+            "refs"
+          ],
+          "additionalProperties": false
+        },
+        "prompt": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 900
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "observed",
+                "author",
+                "reported",
+                "analysis",
+                "unknown"
+              ]
+            },
+            "refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-L]$"
+              },
+              "minItems": 0,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "text",
+            "kind",
+            "refs"
+          ],
+          "additionalProperties": false
+        },
+        "build": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 900
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "observed",
+                "author",
+                "reported",
+                "analysis",
+                "unknown"
+              ]
+            },
+            "refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-L]$"
+              },
+              "minItems": 0,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "text",
+            "kind",
+            "refs"
+          ],
+          "additionalProperties": false
+        },
+        "cost": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 900
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "observed",
+                "author",
+                "reported",
+                "analysis",
+                "unknown"
+              ]
+            },
+            "refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-L]$"
+              },
+              "minItems": 0,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "text",
+            "kind",
+            "refs"
+          ],
+          "additionalProperties": false
+        },
+        "distribution": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 900
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "observed",
+                "author",
+                "reported",
+                "analysis",
+                "unknown"
+              ]
+            },
+            "refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-L]$"
+              },
+              "minItems": 0,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "text",
+            "kind",
+            "refs"
+          ],
+          "additionalProperties": false
+        },
+        "revenue": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 900
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "observed",
+                "author",
+                "reported",
+                "analysis",
+                "unknown"
+              ]
+            },
+            "refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-L]$"
+              },
+              "minItems": 0,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "text",
+            "kind",
+            "refs"
+          ],
+          "additionalProperties": false
+        },
+        "replicate": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 900
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "observed",
+                "author",
+                "reported",
+                "analysis",
+                "unknown"
+              ]
+            },
+            "refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-L]$"
+              },
+              "minItems": 0,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "text",
+            "kind",
+            "refs"
+          ],
+          "additionalProperties": false
+        },
+        "adapt": {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 900
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "observed",
+                "author",
+                "reported",
+                "analysis",
+                "unknown"
+              ]
+            },
+            "refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-L]$"
+              },
+              "minItems": 0,
+              "maxItems": 12,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "text",
+            "kind",
+            "refs"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "creator",
+        "pain",
+        "insight",
+        "solution",
+        "stack",
+        "prompt",
+        "build",
+        "cost",
+        "distribution",
+        "revenue",
+        "replicate",
+        "adapt"
+      ],
+      "additionalProperties": false
+    },
+    "metric": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "type": "string",
+              "enum": [
+                "arr_claim",
+                "first_customer",
+                "monthly_claim",
+                "mrr",
+                "gross_revenue",
+                "profit",
+                "one_time",
+                "gmv"
+              ]
+            },
+            "amount": {
+              "type": "number",
+              "minimum": 0
+            },
+            "currency": {
+              "type": "string",
+              "pattern": "^[A-Z]{3}$"
+            },
+            "period": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            },
+            "attribution": {
+              "type": "string",
+              "enum": [
+                "author",
+                "reported",
+                "payment_connected",
+                "independent"
+              ]
+            },
+            "refs": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-L]$"
+              },
+              "minItems": 1,
+              "maxItems": 12,
+              "uniqueItems": true
+            },
+            "limit": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            }
+          },
+          "required": [
+            "kind",
+            "amount",
+            "currency",
+            "period",
+            "attribution",
+            "refs",
+            "limit"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "experiments": {
+      "type": "object",
+      "properties": {
+        "nocode": {
+          "type": "object",
+          "properties": {
+            "minutes": {
+              "type": "integer",
+              "minimum": 5,
+              "maximum": 60
+            },
+            "action": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            },
+            "deliverable": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            },
+            "signal": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            },
+            "ifNot": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            }
+          },
+          "required": [
+            "minutes",
+            "action",
+            "deliverable",
+            "signal",
+            "ifNot"
+          ],
+          "additionalProperties": false
+        },
+        "developer": {
+          "type": "object",
+          "properties": {
+            "minutes": {
+              "type": "integer",
+              "minimum": 5,
+              "maximum": 60
+            },
+            "action": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            },
+            "deliverable": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            },
+            "signal": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            },
+            "ifNot": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            }
+          },
+          "required": [
+            "minutes",
+            "action",
+            "deliverable",
+            "signal",
+            "ifNot"
+          ],
+          "additionalProperties": false
+        },
+        "founder": {
+          "type": "object",
+          "properties": {
+            "minutes": {
+              "type": "integer",
+              "minimum": 5,
+              "maximum": 60
+            },
+            "action": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            },
+            "deliverable": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            },
+            "signal": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            },
+            "ifNot": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            }
+          },
+          "required": [
+            "minutes",
+            "action",
+            "deliverable",
+            "signal",
+            "ifNot"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "nocode",
+        "developer",
+        "founder"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "slug",
+    "name",
+    "by",
+    "category",
+    "checkedAt",
+    "question",
+    "verdict",
+    "constraint",
+    "sources",
+    "sections",
+    "metric",
+    "experiments"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BuildLens Case v1 • one reviewed case"
+}

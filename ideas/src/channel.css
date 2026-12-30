@@ -1,0 +1,446 @@
+.feed-hub {
+  --fh-outline: #e4e5df;
+  --fh-dim: #656960;
+  --fh-hot: #b73a13;
+  color: #1b1d20;
+  container-type: inline-size;
+  width: 100%;
+  padding: 4px 0 32px;
+}
+.feed-hub :is(h2, h3, p) {
+  margin: 0;
+}
+.feed-hub h2 {
+  font-size: 22px;
+  letter-spacing: -0.022em;
+}
+.feed-hub h3 {
+  font-size: 18px;
+}
+.feed-hub p,
+.feed-hub small,
+.feed-hub .fh-desc {
+  color: var(--fh-dim);
+  font-size: 14px;
+  line-height: 1.65;
+}
+.feed-hub button {
+  font-size: 14px;
+}
+.fh-heading p {
+  margin-top: 6px;
+}
+.fh-heading {
+  margin-bottom: 17px;
+}
+.fh-row,
+.fh-action,
+.fh-source-top,
+.fh-direct,
+.fh-filter,
+.fh-groups,
+.fh-place-label,
+.fh-post {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.fh-between,
+.fh-place-label {
+  justify-content: space-between;
+}
+.fh-between,
+.fh-groups {
+  flex-wrap: wrap;
+}
+.fh-feeds,
+.fh-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 1.5cqw, 20px);
+}
+.feed-hub .fh-source,
+.fh-posts,
+.feed-hub .fh-place {
+  border: 1px solid var(--fh-outline);
+  border-radius: 16px;
+  background: #fff;
+}
+.feed-hub .fh-source {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(17px, 2.1cqw, 26px);
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 13px;
+  text-align: left;
+  min-width: 0;
+  color: inherit;
+}
+.fh-create {
+  --fh-hue: #126f61;
+  --fh-soft: #d5eee5;
+}
+.fh-ruanyf {
+  --fh-hue: #4e48ab;
+  --fh-soft: #e7e5fb;
+}
+.fh-show {
+  --fh-hue: #b54a18;
+  --fh-soft: #ffe5d5;
+}
+.feed-hub .fh-source:after {
+  content: '';
+  position: absolute;
+  right: -70px;
+  bottom: -98px;
+  border-radius: 50%;
+  width: 205px;
+  height: 175px;
+  z-index: -1;
+  opacity: 0.72;
+  background: repeating-radial-gradient(
+    ellipse at center,
+    var(--fh-soft),
+    var(--fh-soft) 2px,
+    transparent 2px,
+    transparent 9px
+  );
+  transform: rotate(-34deg);
+  transition: transform 0.25s;
+}
+.feed-hub .fh-source:hover:enabled:after {
+  transform: translate(-5px, -4px) rotate(-22deg);
+}
+.feed-hub .fh-source[aria-expanded='true'],
+.feed-hub .fh-source:enabled:hover {
+  border-color: var(--fh-hue);
+  background: linear-gradient(170deg, #fff 70%, var(--fh-soft) 180%);
+}
+.feed-hub .fh-source:disabled {
+  opacity: 0.8;
+}
+.fh-source-top {
+  gap: 11px;
+}
+.fh-logo {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 37px;
+  height: 37px;
+  border-radius: 11px;
+  background: var(--fh-soft);
+  color: var(--fh-hue);
+  font-size: 18px;
+  font-weight: 750;
+}
+.fh-source strong {
+  font-size: clamp(16px, 1.65cqw, 20px);
+  font-weight: 680;
+  line-height: 1.45;
+}
+.fh-source .fh-desc {
+  font-weight: 400;
+  flex: 1;
+}
+.fh-action {
+  color: var(--fh-hue);
+  font-weight: 600;
+  min-height: 26px;
+}
+.fh-posts {
+  padding: clamp(16px, 2.1cqw, 26px);
+  margin-top: 14px;
+}
+.fh-direct {
+  font-size: 13px;
+  color: var(--fh-dim);
+  gap: 6px;
+}
+.fh-posts .fh-icon {
+  width: 36px;
+  min-height: 36px;
+  padding: 5px;
+  border: 1px solid transparent;
+  background: none;
+}
+.fh-info {
+  margin: 9px 0 14px;
+}
+.fh-info p {
+  font-size: 13px;
+}
+.fh-filter {
+  height: 36px;
+  max-width: 100%;
+  background: #f6f6f3;
+  color: #737769;
+  border-radius: 9px;
+  padding: 0 11px;
+}
+.fh-filter
+  input[type='search']:not([type='checkbox'], [type='radio'], [type='file']) {
+  font-size: 14px;
+  width: 155px;
+  background: none;
+  outline: none;
+  padding: 0;
+  border: 0;
+}
+.fh-filter:focus-within {
+  box-shadow: 0 0 0 2px #f6895b;
+}
+.fh-post {
+  border-top: 1px solid #eeeee9;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 18px;
+}
+.fh-post:last-child {
+  padding-bottom: 0;
+}
+.fh-text {
+  min-width: 0;
+}
+.fh-text a,
+.feed-hub .fh-place {
+  font-size: 15px;
+  color: inherit;
+  font-weight: 580;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.fh-text a svg {
+  color: #7c807b;
+  vertical-align: -2px;
+}
+.fh-text a:hover,
+.fh-direct:hover {
+  color: var(--fh-hot);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.fh-text small {
+  font-size: 12px;
+  display: block;
+  margin-top: 4px;
+}
+.fh-actions {
+  flex: none;
+  gap: 4px;
+}
+.fh-actions button {
+  font-size: 13px;
+  padding: 7px 10px;
+  min-height: 36px;
+  white-space: nowrap;
+}
+.fh-actions [aria-pressed='true'] {
+  border-color: #f5cebd;
+  background: #fff5ef;
+  color: var(--fh-hot);
+}
+.fh-posts button:enabled:hover {
+  color: var(--fh-hot);
+  background: #fff5ef;
+  border-color: #f5cebd;
+}
+.fh-status:not(:empty) {
+  font-size: 14px;
+  color: #684129;
+  margin: 10px 0;
+  padding: 13px 16px;
+  border-radius: 10px;
+  background: #fff6ea;
+}
+.fh-posts button.fh-more {
+  display: flex;
+  margin: 8px auto 0;
+  border-color: transparent;
+  color: #50574d;
+}
+.fh-places {
+  margin-top: 32px;
+}
+.fh-places h2 span {
+  font-size: 14px;
+  vertical-align: 2px;
+  color: var(--fh-dim);
+  font-weight: 500;
+  background: #eeeee9;
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 7px;
+  margin-left: 3px;
+}
+.fh-groups {
+  margin-bottom: 16px;
+  gap: 7px;
+}
+.fh-groups button {
+  min-height: 34px;
+  border-radius: 22px;
+  border: 0;
+  color: #4d5149;
+  background: #efefeb;
+  padding: 7px 15px;
+}
+.fh-groups button:hover {
+  background: #e4e4dd;
+}
+.fh-groups button[aria-pressed='true'] {
+  background: #202320;
+  color: #fff;
+}
+.fh-grid {
+  gap: 12px;
+}
+.feed-hub .fh-place {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 18px;
+  border-radius: 13px;
+  transition: border-color 0.15s;
+}
+.fh-place-label {
+  line-height: 1.55;
+}
+.fh-place-label svg {
+  color: #83867e;
+}
+.fh-place small {
+  display: block;
+  color: #686e63;
+  font-size: 13px;
+  font-weight: 400;
+}
+.feed-hub .fh-place:hover,
+.feed-hub .fh-place:hover svg {
+  color: var(--fh-hot);
+  border-color: #efab93;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fh-busy {
+    animation: fh-busy-turn 1s linear infinite;
+  }
+  @keyframes fh-busy-turn {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
+@container (max-width:810px) {
+  .fh-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .fh-source .fh-desc {
+    font-size: 13px;
+  }
+  .fh-source-top {
+    gap: 7px;
+  }
+  .fh-logo {
+    width: 31px;
+    height: 31px;
+    font-size: 16px;
+    border-radius: 9px;
+  }
+}
+@container (max-width:680px) {
+  .fh-feeds {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  .feed-hub .fh-source {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 16px;
+    gap: 7px 10px;
+  }
+  .fh-source .fh-desc {
+    grid-column: 1/-1;
+  }
+  .fh-action {
+    grid-column: 2;
+    grid-row: 1;
+    font-size: 13px;
+    gap: 5px;
+  }
+  .fh-post {
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .fh-actions {
+    margin-left: auto;
+  }
+  .fh-post {
+    padding: 13px 0;
+  }
+  .fh-text {
+    flex-basis: 100%;
+  }
+  .fh-info .fh-filter {
+    width: 100%;
+  }
+  .fh-filter
+    input[type='search']:not([type='checkbox'], [type='radio'], [type='file']) {
+    width: 100%;
+    font-size: 16px;
+  }
+  .fh-groups {
+    gap: 5px;
+  }
+  .fh-groups button {
+    font-size: 13px;
+    padding: 7px 12px;
+  }
+}
+@container (max-width:465px) {
+  .feed-hub h2 {
+    font-size: 20px;
+  }
+  .feed-hub h3 {
+    font-size: 16px;
+  }
+  .fh-heading p {
+    font-size: 13px;
+  }
+  .fh-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+  .feed-hub .fh-place {
+    padding: 13px 16px;
+    gap: 3px;
+  }
+  .fh-groups button {
+    font-size: 13px;
+    padding-inline: 10px;
+  }
+  .fh-source .fh-desc {
+    font-size: 12px;
+  }
+  .fh-posts .fh-between > .fh-row {
+    margin-left: auto;
+  }
+  .fh-places {
+    margin-top: 24px;
+  }
+}
+@container (max-width:325px) {
+  .fh-groups {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .feed-hub .fh-source {
+    padding: 14px 12px;
+  }
+  .fh-source strong {
+    font-size: 15px;
+  }
+}

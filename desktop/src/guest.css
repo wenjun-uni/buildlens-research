@@ -1,0 +1,64 @@
+.zen-utils .guest-status:not(.linked) i {
+  background: #8999b1;
+  box-shadow: none;
+}
+.hero-body .guest-access {
+  margin: 0 0 19px;
+  font-size: 13px;
+  color: #c3d0e4;
+}
+.guest-line,
+.guest-line > span,
+.guest-quota {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 12px;
+  row-gap: 3px;
+}
+.guest-line > span {
+  gap: 6px;
+  font-weight: 600;
+  color: #e3eeff;
+}
+.guest-line > span svg,
+.guest-quota b,
+.guest-access[data-available='true'] .guest-quota > span:first-child {
+  color: #75efd6;
+}
+.guest-quota {
+  color: #c6d2e7;
+  font-variant-numeric: tabular-nums;
+}
+.guest-access[data-available='false'] .guest-quota > span:first-child {
+  color: #ffd29d;
+}
+.guest-access .guest-refresh {
+  font-size: 12px;
+  padding: 5px 3px;
+  color: #afc4ff;
+  gap: 5px;
+  white-space: nowrap;
+}
+.guest-access .guest-refresh svg {
+  width: 13px;
+  height: 13px;
+}
+.guest-access .guest-refresh:hover {
+  color: #70f5d4;
+}
+.guest-access p {
+  font-size: 12px;
+  color: #a4b3cc;
+  line-height: 1.65;
+  margin: 5px 0 0;
+}
+@media (max-width: 1140px) {
+  .hero-body .guest-access {
+    font-size: 12px;
+  }
+  .guest-line,
+  .guest-quota {
+    column-gap: 9px;
+  }
+}

@@ -1,0 +1,286 @@
+.signin {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: clamp(16px, 4vw, 64px);
+  background:
+    radial-gradient(ellipse at 30% 30%, #eef2ff, transparent 75%), #f8faff;
+}
+.signin-box {
+  display: grid;
+  grid-template-columns: 45% 55%;
+  border-radius: 24px;
+  overflow: hidden;
+  width: min(915px, 100%);
+  border: 1px solid #dce4f5;
+  box-shadow:
+    0 22px 64px #263f7812,
+    0 3px 10px #234ff105;
+  background: white;
+}
+.signin-art {
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 26px;
+  background:
+    radial-gradient(#94b1ff61 1px, transparent 1.3px) 50% 0/19px 19px,
+    linear-gradient(140deg, #f1f5ff, #dfe8ff);
+}
+.signin-art > span {
+  font-size: 17px;
+  color: #244278;
+  font-weight: 550;
+  align-self: center;
+  text-align: center;
+}
+.art-canvas {
+  position: relative;
+  width: 220px;
+  max-width: 100%;
+  height: 220px;
+  margin: 12px auto;
+}
+.art-paper {
+  position: absolute;
+  width: 74%;
+  height: 92%;
+  top: 4%;
+  left: 11%;
+  border-radius: 17px;
+  transform: rotate(-8deg);
+  background: linear-gradient(150deg, #ccdbff, #8eaaff);
+  box-shadow: 0 14px 30px #355bd921;
+}
+.art-paper.front {
+  padding: 27px 21px;
+  background: linear-gradient(145deg, #fff, #f9fbff);
+  transform: rotate(7deg);
+  border: 1px solid white;
+}
+.doc-title {
+  background: #2b59ee;
+  height: 10px;
+  width: 50%;
+  border-radius: 10px;
+  margin-bottom: 18px;
+}
+.doc-line {
+  height: 6px;
+  border-radius: 6px;
+  background: #d6e1fa;
+  margin-top: 10px;
+}
+.doc-line.short {
+  width: 68%;
+}
+.art-chart {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  height: 74px;
+  margin-top: 15px;
+  border-bottom: 1px solid #dce4f8;
+  padding: 0 3px;
+}
+.art-chart i {
+  width: 11%;
+  border-radius: 4px 4px 0 0;
+  background: linear-gradient(#3866ff, #9eb8ff);
+}
+.art-cloud {
+  position: absolute;
+  background: linear-gradient(130deg, #4e7afa, #1942e7);
+  color: white;
+  bottom: 2px;
+  right: 0;
+  width: 74px;
+  height: 74px;
+  border-radius: 23px;
+  box-shadow: 0 12px 25px #234ff13d;
+  display: grid;
+  place-items: center;
+}
+.signin form {
+  padding: clamp(28px, 5vw, 58px);
+  align-self: center;
+}
+.cloud-caption,
+.service-bottom b {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.cloud-caption {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--blue);
+  margin-bottom: 17px;
+}
+.signin form > p:not(.warn) {
+  color: var(--muted);
+  margin: 10px 0 25px;
+  text-wrap: pretty;
+}
+.signin label {
+  font-weight: 600;
+  display: block;
+  font-size: 15px;
+}
+.signin input,
+.info input {
+  display: block;
+  font-weight: 400;
+  font-size: 16px;
+  margin: 8px 0;
+}
+.signin form button.primary {
+  width: 100%;
+  min-height: 48px;
+  font-size: 16px;
+  margin: 10px 0 16px;
+}
+.signin form small,
+.info small {
+  display: block;
+  font-size: 13px;
+}
+dialog.info {
+  width: min(545px, 94vw);
+  font-size: 15px;
+  line-height: 1.65;
+}
+.info p {
+  margin: 12px 0 16px;
+}
+.info .connection-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #f1f5ff;
+  color: #294881;
+  padding: 13px 16px;
+  border-radius: 12px;
+  margin-top: 16px;
+}
+.info .configured,
+.connection-ok {
+  background: #ecf8f2;
+  color: #145842;
+}
+.connection-ok {
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+.connection-head b {
+  font-size: 16px;
+}
+.info form a {
+  font-size: 14px;
+}
+.info .connect-actions {
+  margin-top: 14px;
+}
+.info .service-bottom {
+  border-top: 1px solid var(--line);
+  padding: 16px 0 0;
+}
+.info .service-bottom p {
+  color: var(--muted);
+  margin: 5px 0;
+  font-size: 14px;
+}
+.info .service-bottom .plain {
+  color: var(--blue);
+  font-size: 14px;
+}
+.sync-problem {
+  width: min(960px, 91%);
+  margin: 16px auto;
+  padding: 14px 18px;
+}
+.sync-problem .row {
+  margin-top: 10px;
+}
+@media (max-width: 720px) {
+  .signin-box {
+    width: min(100%, 460px);
+    grid-template-columns: 100%;
+    border-radius: 18px;
+  }
+  .signin .signin-art {
+    padding: 20px 24px;
+  }
+  .art-canvas,
+  .signin-art > span {
+    display: none;
+  }
+  .signin form {
+    padding: 26px clamp(18px, 5vw, 28px);
+  }
+  .signin h1 {
+    font-size: 27px;
+  }
+}
+@media (max-width: 540px) {
+  dialog.info {
+    padding: 17px 18px;
+  }
+}
+.research .cn-access {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: #eef3ff;
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-top: 20px;
+}
+.cn-access > div {
+  flex: 1 1 260px;
+}
+.cn-access b {
+  color: #244491;
+}
+.cn-access small {
+  display: block;
+  margin-top: 3px;
+}
+.cn-access button {
+  color: var(--blue);
+  font-weight: 600;
+}
+.online .usage-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.top .service.idle:before {
+  background: #97a5bb;
+}
+@media (max-width: 430px) {
+  .top .local .local-label {
+    font-size: 12px;
+  }
+  .top .local .service {
+    padding-left: 7px;
+  }
+  .top .local > svg {
+    display: none;
+  }
+}
+.filing {
+  padding: 12px 18px;
+  font-size: 13px;
+  text-align: center;
+}
+.filing a {
+  color: var(--muted);
+}
+body:has(.filing) .signin {
+  min-height: calc(100dvh - 48px);
+}

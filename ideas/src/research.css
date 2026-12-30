@@ -1,0 +1,96 @@
+.fields,
+.research label:not(:has([type='checkbox'])) {
+  display: grid;
+  gap: 17px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.research label {
+  font-weight: 600;
+  display: block;
+}
+.research label:not(:has([type='checkbox'])) {
+  gap: 7px;
+}
+.research input,
+.research textarea {
+  font-weight: 400;
+}
+.research .panel h2 {
+  font-size: 21px;
+}
+.research .panel > textarea {
+  margin-bottom: 15px;
+}
+.research summary {
+  color: var(--blue);
+  cursor: pointer;
+}
+.matches,
+.hint {
+  background: #eff4ff;
+  padding: 14px 17px;
+  border-radius: 11px;
+  color: #233e79;
+}
+.matches .match {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  border-top: 1px solid #d7e3fc;
+  margin-top: 10px;
+  padding-top: 10px;
+}
+.matches [aria-pressed='true'] {
+  color: white;
+  background: var(--blue);
+}
+.matches p {
+  margin: 10px 0 0;
+}
+.preview {
+  border-top: 1px solid var(--line);
+  margin-top: 22px;
+  padding-top: 20px;
+}
+.preview h3,
+.preview label,
+.preview button {
+  margin-top: 15px;
+}
+.preview pre {
+  font-size: 14px;
+  max-height: 310px;
+  background: var(--bg);
+  padding: 14px;
+  overflow: auto;
+  word-break: break-all;
+}
+.backup {
+  margin: 18px 0 24px;
+}
+.draft-report summary {
+  font-weight: 600;
+  padding: 6px 0;
+}
+.draft-refs {
+  display: flex;
+  align-items: center;
+  gap: 6px 12px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+.draft-dimension {
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+.draft-dimension p,
+.draft-trial p {
+  margin: 6px 0;
+}
+.draft-trial {
+  padding: 17px;
+  background: var(--bg);
+  border-radius: 12px;
+}

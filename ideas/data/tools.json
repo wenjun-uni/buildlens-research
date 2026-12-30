@@ -1,0 +1,194 @@
+[
+  {
+    "id": "oss-f8a5b3eb1d2eb386",
+    "name": "HelloGitHub",
+    "url": "https://github.com/521xueweihan/HelloGitHub",
+    "source": "Awesome Chinese Repos",
+    "fact": "目录分类为学习与教育。仓库标识为 521xueweihan/HelloGitHub。",
+    "tags": "中文项目 学习与教育 Learning & Education 521xueweihan"
+  },
+  {
+    "id": "oss-c0c331f4dcf8a78b",
+    "name": "SmartRefreshLayout",
+    "url": "https://github.com/scwang90/SmartRefreshLayout",
+    "source": "Awesome Chinese Repos",
+    "fact": "目录分类为移动应用开发。相关关键词有手机、移动端。仓库标识为 scwang90/SmartRefreshLayout。",
+    "tags": "中文项目 移动应用开发 手机 移动端 Mobile Development scwang90"
+  },
+  {
+    "id": "oss-e5c74221df056360",
+    "name": "amule",
+    "url": "https://github.com/amule-org/amule",
+    "source": "stack127",
+    "fact": "目录分类为文件共享与同步。相关关键词有文件传输。仓库标识为 amule-org/amule。",
+    "tags": "自托管 文件共享与同步 文件传输 file sharing sync amule-org"
+  },
+  {
+    "id": "oss-32ad22e77c38bc37",
+    "name": "Baikal",
+    "url": "https://github.com/sabre-io/Baikal",
+    "source": "stack127",
+    "fact": "目录分类为日程与通讯录。相关关键词有排期、日历。仓库标识为 sabre-io/Baikal。",
+    "tags": "自托管 日程与通讯录 排期 日历 calendars contacts sabre-io"
+  },
+  {
+    "id": "oss-4b5196304878e49d",
+    "name": "Buybutler",
+    "url": "https://github.com/Tom-Joad/buybutler",
+    "source": "stack127",
+    "fact": "目录分类为餐饮与菜谱。相关关键词有店铺、零售。仓库标识为 Tom-Joad/buybutler。",
+    "tags": "自托管 餐饮与菜谱 店铺 零售 recipes food Tom-Joad"
+  },
+  {
+    "id": "oss-a84b50a202072c3b",
+    "name": "Codex",
+    "url": "https://github.com/ajslater/codex",
+    "source": "stack127",
+    "fact": "目录分类为电子书与图书馆。相关关键词有办公、文档。仓库标识为 ajslater/codex。",
+    "tags": "自托管 电子书与图书馆 办公 文档 ebooks libraries ajslater"
+  },
+  {
+    "id": "oss-8dcd7ca6d64c08d8",
+    "name": "Diacamma",
+    "url": "https://github.com/Diacamma2/asso",
+    "source": "stack127",
+    "fact": "目录分类为商业与电商。仓库标识为 Diacamma2/asso。",
+    "tags": "自托管 商业与电商 business commerce Diacamma2"
+  },
+  {
+    "id": "oss-2bc88de6d75f0bed",
+    "name": "eLabFTW",
+    "url": "https://github.com/elabftw/elabftw",
+    "source": "stack127",
+    "fact": "目录分类为文档与 PDF 处理。相关关键词有笔记、图书、阅读。仓库标识为 elabftw/elabftw。",
+    "tags": "自托管 文档与 PDF 处理 笔记 图书 阅读 documents pdfs elabftw"
+  },
+  {
+    "id": "oss-82754f8142ad612e",
+    "name": "Firefly III",
+    "url": "https://github.com/firefly-iii/firefly-iii",
+    "source": "stack127",
+    "fact": "目录分类为记账与预算。相关关键词有支出、预算。仓库标识为 firefly-iii/firefly-iii。",
+    "tags": "自托管 记账与预算 支出 预算 finance budgeting firefly-iii"
+  },
+  {
+    "id": "oss-af4ac08c28739e23",
+    "name": "Glance",
+    "url": "https://github.com/glanceapp/glance",
+    "source": "stack127",
+    "fact": "目录分类为书签与稍后阅读、数据看板、RSS 资讯订阅。相关关键词有仪表盘、看板。仓库标识为 glanceapp/glance。",
+    "tags": "自托管 书签与稍后阅读 数据看板 RSS 资讯订阅 仪表盘 看板 bookmarks read it later dashboards rss feeds glanceapp"
+  },
+  {
+    "id": "oss-d8975c571f300e0b",
+    "name": "Homarr iFrames",
+    "url": "https://github.com/diogovalentte/homarr-iframes",
+    "source": "stack127",
+    "fact": "目录分类为数据看板。相关关键词有仪表盘、看板。仓库标识为 diogovalentte/homarr-iframes。",
+    "tags": "自托管 数据看板 仪表盘 看板 dashboards diogovalentte"
+  },
+  {
+    "id": "oss-ce9986c6831832b4",
+    "name": "Jelu",
+    "url": "https://github.com/bayang/jelu",
+    "source": "stack127",
+    "fact": "目录分类为电子书与图书馆。仓库标识为 bayang/jelu。",
+    "tags": "自托管 电子书与图书馆 ebooks libraries bayang"
+  },
+  {
+    "id": "oss-06df98323ea01738",
+    "name": "LibreTime",
+    "url": "https://github.com/libretime/libretime",
+    "source": "stack127",
+    "fact": "目录分类为工作流自动化、音乐与音频。相关关键词有排期、日历、音频、流媒体。仓库标识为 libretime/libretime。",
+    "tags": "自托管 工作流自动化 音乐与音频 排期 日历 音频 流媒体 automation music audio libretime"
+  },
+  {
+    "id": "oss-15ed1720781c7649",
+    "name": "MangaPixer",
+    "url": "https://github.com/dixit92/mangapixer",
+    "source": "stack127",
+    "fact": "目录分类为电子书与图书馆。仓库标识为 dixit92/mangapixer。",
+    "tags": "自托管 电子书与图书馆 ebooks libraries dixit92"
+  },
+  {
+    "id": "oss-087a9f126db8835b",
+    "name": "Modrinth App",
+    "url": "https://github.com/modrinth/code",
+    "source": "stack127",
+    "fact": "目录分类为游戏。仓库标识为 modrinth/code。",
+    "tags": "自托管 游戏 games modrinth"
+  },
+  {
+    "id": "oss-6e508dc1b8b0e98b",
+    "name": "njMule",
+    "url": "https://github.com/njMule/njMule",
+    "source": "stack127",
+    "fact": "目录分类为文件共享与同步。仓库标识为 njMule/njMule。",
+    "tags": "自托管 文件共享与同步 file sharing sync njMule"
+  },
+  {
+    "id": "oss-e29b988ee9633384",
+    "name": "Open Source POS",
+    "url": "https://github.com/opensourcepos/opensourcepos",
+    "source": "stack127",
+    "fact": "目录分类为商业与电商。相关关键词有库存、仓储、客户管理、店铺、零售、工作流。仓库标识为 opensourcepos/opensourcepos。",
+    "tags": "自托管 商业与电商 库存 仓储 客户管理 店铺 零售 工作流 business commerce opensourcepos"
+  },
+  {
+    "id": "oss-a8197a292e65c476",
+    "name": "Pictaria Server",
+    "url": "https://github.com/pictaria-ai/pictaria-server",
+    "source": "stack127",
+    "fact": "目录分类为人工智能与机器学习、照片与画廊。相关关键词有相册、摄影、AI、人工智能。仓库标识为 pictaria-ai/pictaria-server。",
+    "tags": "自托管 人工智能与机器学习 照片与画廊 相册 摄影 AI 人工智能 ai ml photos galleries pictaria-ai"
+  },
+  {
+    "id": "oss-a1b309dbb6ba8326",
+    "name": "Pydio",
+    "url": "https://github.com/pydio/cells",
+    "source": "stack127",
+    "fact": "目录分类为文件共享与同步。相关关键词有协作、团队。仓库标识为 pydio/cells。",
+    "tags": "自托管 文件共享与同步 协作 团队 file sharing sync pydio"
+  },
+  {
+    "id": "oss-264ba32d2c88df26",
+    "name": "RSS Monster",
+    "url": "https://github.com/pietheinstrengholt/rssmonster",
+    "source": "stack127",
+    "fact": "目录分类为RSS 资讯订阅。相关关键词有接口、API。仓库标识为 pietheinstrengholt/rssmonster。",
+    "tags": "自托管 RSS 资讯订阅 接口 API rss feeds pietheinstrengholt"
+  },
+  {
+    "id": "oss-ccd53771406e88c3",
+    "name": "SIP3",
+    "url": "https://github.com/sip3io/sip3-captain-ce",
+    "source": "stack127",
+    "fact": "目录分类为即时沟通、服务状态监测。仓库标识为 sip3io/sip3-captain-ce。",
+    "tags": "自托管 即时沟通 服务状态监测 communication monitoring status sip3io"
+  },
+  {
+    "id": "oss-8732189f226eaefa",
+    "name": "Supysonic",
+    "url": "https://github.com/spl0k/supysonic",
+    "source": "stack127",
+    "fact": "目录分类为音乐与音频。相关关键词有音乐、接口、API。仓库标识为 spl0k/supysonic。",
+    "tags": "自托管 音乐与音频 音乐 接口 API music audio spl0k"
+  },
+  {
+    "id": "oss-adf96c79487b7678",
+    "name": "Transmission",
+    "url": "https://github.com/transmission/transmission",
+    "source": "stack127",
+    "fact": "目录分类为文件共享与同步、影音自动化。相关关键词有桌面。仓库标识为 transmission/transmission。",
+    "tags": "自托管 文件共享与同步 影音自动化 桌面 file sharing sync media automation transmission"
+  },
+  {
+    "id": "oss-a1e2cd5a3171c638",
+    "name": "Watcharr",
+    "url": "https://github.com/sbondCo/Watcharr",
+    "source": "stack127",
+    "fact": "目录分类为电子书与图书馆。仓库标识为 sbondCo/Watcharr。",
+    "tags": "自托管 电子书与图书馆 ebooks libraries sbondCo"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "name": "buildlens-ideas",
+  "version": "1.5.0",
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "1.88.0",
+    "zod": "4.6.7",
+    "esbuild": "0.25.12",
+    "vite": "6.4.6"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "vite build && esbuild demo/preview.ts --bundle --platform=node --target=node22 --format=esm --outfile=demo/preview.mjs && node tools/packageCatalog.mjs",
+    "start": "node demo/preview.mjs serve"
+  }
+}

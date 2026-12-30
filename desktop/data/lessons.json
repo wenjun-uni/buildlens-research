@@ -1,0 +1,267 @@
+[
+  {
+    "id": "lesson-ai-ideas",
+    "name": "没有创业点子，怎么从 AI 入手？",
+    "url": "https://www.ycombinator.com/library/M8-how-to-get-ai-startup-ideas",
+    "source": "YC Startup Library",
+    "fact": "这堂课聚焦准创始人想做 AI 产品、却想不到具体场景的问题。带着一件你每周都要重复做的事去看，试写一条可以被验证的需求。",
+    "tags": "人工智能 找点子 场景 AI startup ideas 灵感"
+  },
+  {
+    "id": "lesson-pick-one",
+    "name": "手里有好几个方向，先做哪一个？",
+    "url": "https://www.ycombinator.com/library/Ri-how-to-pick-a-startup-idea",
+    "source": "YC Startup School",
+    "fact": "Jon Xu 建议选定一个方向，深入到能够看懂客户日常工作的程度，再用真实反馈挖出更具体的问题。试着请一位客户演示上次完成任务的全过程。",
+    "tags": "机会选择 需求验证 访谈 方向 客户 Jon Xu idea selection"
+  },
+  {
+    "id": "lesson-customers",
+    "name": "怎样找到第一批愿意付费的人？",
+    "url": "https://www.ycombinator.com/library/SF-how-to-get-your-first-10-customers",
+    "source": "YC Startup School",
+    "fact": "Max Kolysh 用创始人的故事说明怎样识别合适的买家、开启对话并争取前十位客户。可以先分清使用产品的人和最终决定付款的人。",
+    "tags": "第一单 首批客户 获客 销售 冷启动 B2B sales first 10 customers Max Kolysh"
+  },
+  {
+    "id": "lesson-first-version",
+    "name": "第一版到底要做多少功能？",
+    "url": "https://www.ycombinator.com/library/6f-how-to-plan-an-mvp",
+    "source": "YC Startup Library",
+    "fact": "Michael Seibel 讨论第一版如何让少量目标用户真正试用。先列出可以交到他们手上的最小成果，再删掉暂时不影响验证的功能。",
+    "tags": "MVP 最小可行产品 验证 交付 试用 产品范围 Michael Seibel"
+  },
+  {
+    "id": "lesson-pricing",
+    "name": "从谁付款、为何付款开始设计价格",
+    "url": "https://www.ycombinator.com/library/Gh-yc-guide-to-business-models",
+    "source": "YC Startup Library",
+    "fact": "课程拆解 YC 企业中常见的商业模式和定价选择。可以对照按次交付、持续订阅与企业合同，写下每种模式下买家能得到的具体成果。",
+    "tags": "商业模式 定价 订阅 服务费 收费 变现 SaaS pricing business models"
+  },
+  {
+    "id": "lesson-launch",
+    "name": "一次发布没反应，第二次怎么试？",
+    "url": "https://www.ycombinator.com/blog/startup-school-week-4-recap-kat-manalac-and-gustaf-alstromer/",
+    "source": "YC Startup School",
+    "fact": "第 4 周回顾谈到社交媒体、预订和建立社区。可从 00:35 听反复发布的方法，从 19:48 听增长和验证需求的讨论。",
+    "tags": "产品发布 自媒体 预售 社群 增长 冷启动 launch growth Kat Mañalac Gustaf Alströmer"
+  },
+  {
+    "id": "lesson-idea-fit",
+    "name": "从自己熟悉的难题里发现机会",
+    "url": "https://www.ycombinator.com/library/8g-how-to-get-startup-ideas",
+    "source": "YC Startup Library",
+    "fact": "课程讨论创始人和目标市场的匹配。亲身遇到问题有助于判断该做什么，再找几个有相同经历的人，看看他们现在怎样处理。",
+    "tags": "创始人 市场匹配 个人痛点 选题 找点子 founder market fit startup ideas"
+  },
+  {
+    "id": "lesson-test-ideas",
+    "name": "把模糊点子讲给可能的搭档听",
+    "url": "https://www.ycombinator.com/library/7x-how-to-get-and-test-ideas",
+    "source": "YC Startup Library",
+    "fact": "Michael Seibel 从想法的产生与验证谈到和潜在合伙人讨论问题。可以试着各写一份目标客户描述，再对照谁对客户的工作更熟悉。",
+    "tags": "合伙人 头脑风暴 机会验证 idea validation Michael Seibel"
+  },
+  {
+    "id": "lesson-metrics",
+    "name": "怎样判断产品在变好？",
+    "url": "https://www.ycombinator.com/library/KR-key-startup-metrics",
+    "source": "YC Startup School",
+    "fact": "Tom Blomfield 讲解初创公司常用指标，也谈到企业客户的收入留存。试着为产品选一个重点数字，写清统计周期、分母和不计入的项目。",
+    "tags": "经营指标 收入留存 增长 数据 metrics retention KPI Tom Blomfield"
+  },
+  {
+    "id": "lesson-first-goals",
+    "name": "还没上线，怎么定每周目标？",
+    "url": "https://www.ycombinator.com/blog/startup-school-week-2-recap-michael-seibel-adora-cheung-and-ilya-volodarsky/",
+    "source": "YC Startup School",
+    "fact": "第 2 周回顾把产品试做、目标和数据分析连在一起。10:17 起讨论如何选择关键指标，21:25 提到未上线阶段，30:27 起进入数据分析。",
+    "tags": "试做 目标 进度 MVP 数据分析 KPI Analytics Adora Cheung Segment"
+  },
+  {
+    "id": "lesson-activation",
+    "name": "注册以后，用户在哪一步离开？",
+    "url": "https://www.ycombinator.com/library/8H-analytics-for-startups",
+    "source": "YC Startup Library",
+    "fact": "课程用用户经过的步骤解释转化漏斗和分组留存。给自己的试用流程标出首次完成任务、再次使用和升级订阅三个动作，再逐段找流失。",
+    "tags": "试用 转付费 用户行为 数据分析 留存 漏斗 cohort analytics conversion"
+  },
+  {
+    "id": "lesson-retention",
+    "name": "一批新用户，几周后还剩多少人？",
+    "url": "https://www.ycombinator.com/library/dU-how-to-start-a-startup-growth",
+    "source": "YC Startup Library",
+    "fact": "YC 在斯坦福的创业课程讲到持续使用和留存曲线。可以按首次使用的星期分组，看看哪些人会回来，以及他们第一次完成了什么。",
+    "tags": "复购 留存曲线 用户分组 增长 Stanford growth retention"
+  },
+  {
+    "id": "lesson-explain",
+    "name": "怎么用几句话把产品讲清楚？",
+    "url": "https://www.ycombinator.com/library/6q-how-to-pitch-your-startup",
+    "source": "YC Startup Library",
+    "fact": "课程从投资人评估想法的角度谈如何介绍项目。可以把自己的介绍改成目标客户、遇到的难题、解决办法和已有验证四句话。",
+    "tags": "表达 路演 产品介绍 自媒体 pitch startup storytelling"
+  },
+  {
+    "id": "lesson-partner",
+    "name": "如何试出两个人能不能一起做事？",
+    "url": "https://www.ycombinator.com/library/Im-keys-to-successful-co-founder-relationships",
+    "source": "YC Startup Library",
+    "fact": "这场对话讨论寻找、评估联合创始人和经营合作关系。可以用一个小项目观察双方如何分工、处理分歧以及交接结果。",
+    "tags": "协作 搭档 合伙人 联合创始人 cofounder team Divya Bhat"
+  },
+  {
+    "id": "lesson-doordash",
+    "name": "同样做外卖，怎样找到大平台遗漏的客户？",
+    "url": "https://www.ycombinator.com/library/tP-ai-startups-need-to-find-product-market-fit-every-quarter",
+    "source": "YC Startup School Taipei",
+    "fact": "Andy Fang 在对谈中回顾 DoorDash 如何关注郊区顾客和餐馆选择。可以照此列出主流方案覆盖得不好的一个地区、一类人或一个时段。",
+    "tags": "本地生活 垂直细分 用户分层 餐饮 差异化 DoorDash AI PMF"
+  },
+  {
+    "id": "lesson-course-guide",
+    "name": "YC 创业课导览，按当前难题选课",
+    "url": "https://www.ycombinator.com/blog/startup-school-videos",
+    "source": "YC Startup School",
+    "fact": "YC 汇总了从想法、用户访谈、定价到首批客户的公开课程。先看与自己下一步行动对应的一节，再带着试过的结果回来查下一节。",
+    "tags": "课程目录 创业入门 访谈 价格 早期客户 免费公开课 startup school curriculum Y Combinator"
+  },
+  {
+    "id": "lesson-x-sheet",
+    "name": "用一张共享表试出第一批共建者",
+    "url": "https://x.com/levelsio/status/481228588390547456",
+    "source": "X · @levelsio",
+    "fact": "Pieter Levels 公开邀请远程工作者一起填写城市清单。可以先分享一张允许补充的表，观察谁愿意贡献数据，以及大家最关心哪些列。",
+    "tags": "X Twitter Nomad List 远程工作 共建 垂直信息 MVP 无代码 Pieter Levels",
+    "fallback": "https://levels.io/product-hunt-hacker-news-number-one/"
+  },
+  {
+    "id": "lesson-x-landing",
+    "name": "用户第一眼能看出你卖什么吗？",
+    "url": "https://x.com/levelsio/status/1335266496176660480",
+    "source": "X · @levelsio",
+    "fact": "作者在给创业者的反馈中指出，读完多个页面仍猜不出服务内容，产品用词也让他困惑。把首页交给一个陌生人，让他试着复述产品用途。",
+    "tags": "X Twitter landing page 首页文案 转化 用户反馈 Pieter Levels",
+    "fallback": "https://levels.io/copywriting/"
+  },
+  {
+    "id": "lesson-x-video",
+    "name": "AI 生成一段短片后，用户还得做什么？",
+    "url": "https://x.com/levelsio/status/2083654998404268188",
+    "source": "X · @levelsio",
+    "fact": "作者在 Photo AI 中加入视频编辑器，把片段生成和后续剪辑接起来。他描述了需要切到其他工具拼接片段的麻烦。观察用户完成任务后还要打开哪个软件。",
+    "tags": "X Twitter Photo AI 视频生成 短视频 剪辑 工具集成 内容创作 AI Video editing Pieter Levels",
+    "fallback": "https://levels.io/video-editor-added-to-photo-ai"
+  },
+  {
+    "id": "lesson-x-similar",
+    "name": "原型都很像，差异怎么让客户看见？",
+    "url": "https://x.com/levelsio/status/2079306453676851548",
+    "source": "X · @levelsio",
+    "fact": "这条帖转述了一位读者对一批早期项目相似性的观察，作者也分享了自己的看法。可以请客户不看品牌名比较两个成果，并说出愿意选你的理由。",
+    "tags": "X Twitter 竞争分析 需求验证 差异化 AI 产品定位 SaaS Pieter Levels",
+    "fallback": "https://levels.io/seed-incubator-apps-all-similar-ai-slop"
+  },
+  {
+    "id": "lesson-x-map",
+    "name": "把城市数据库做成一眼能比较的图",
+    "url": "https://x.com/levelsio/status/2089055964309671944",
+    "source": "X · @levelsio",
+    "fact": "作者用 Nomads.com 的数据重绘城市对比图，根据读者意见调整坐标轴方向，并说明生活质量指标的构成。试着给自己的选购表画一张双指标图。",
+    "tags": "X Twitter 二维图 可视化 城市 数据服务 用户反馈 Nomads data visualization Pieter Levels",
+    "fallback": "https://levels.io/best-worst-value-cities-nomads"
+  },
+  {
+    "id": "lesson-x-diy",
+    "name": "用户可以自己做，还会为什么付钱？",
+    "url": "https://x.com/levelsio/status/2079542570435178694",
+    "source": "X · @levelsio",
+    "fact": "Pieter Levels 用一段开发者与使用者的对话讨论用户自制工具的可能。这是一则个案。做访谈时可追问，对方愿意自己维护哪部分，又想把哪些事交给别人。",
+    "tags": "X Twitter 软件替代 付费动机 AI 编程 订阅 续费 客户访谈 Pieter Levels",
+    "fallback": "https://levels.io/ai-removes-app-layer-as-customers-vibecode-clones"
+  },
+  {
+    "id": "lesson-x-edge",
+    "name": "当开发更快时，独立创作者还靠什么？",
+    "url": "https://x.com/levelsio/status/2082795824258359493",
+    "source": "X · @levelsio",
+    "fact": "作者讨论 AI 降低制作成本后，渠道、品牌和独有数据可能变得更重要。这是对竞争的观点。可以列出自己已经能接触到的人群和有权使用的独特资料。",
+    "tags": "X Twitter indie hacker 分发 品牌 渠道 独立开发 数据优势 Pieter Levels",
+    "fallback": "https://levels.io/indie-hackers-first-to-go-extinct-with-ai"
+  },
+  {
+    "id": "lesson-x-naval",
+    "name": "怎样把反复交付的劳动变成可复用的成果？",
+    "url": "https://x.com/naval/status/1002103360646823936",
+    "source": "X · @naval",
+    "fact": "Naval 的系列帖及配套访谈讨论了长期可用的资产，例如持续为用户提供服务的软件。可把自己重复做过的交付步骤拆开，找出能够重复使用的部分。",
+    "tags": "X Twitter Naval Ravikant 个人能力 资产 可复用 服务产品化 AngelList",
+    "fallback": "https://nav.al/rich"
+  },
+  {
+    "id": "lesson-hacker-tube",
+    "name": "从不满意的视频推荐，做出自己的垂直入口",
+    "url": "https://karpathy.bearblog.dev/hacker-tube/",
+    "source": "Andrej Karpathy",
+    "fact": "作者因不满意 YouTube 推荐，尝试从 Hacker News 评论中挑出被推荐的视频。他还补充了自己完成的准备工作。可借鉴其中先选社区、再筛选推荐理由的思路。",
+    "tags": "HackerTube Hacker News YouTube 垂直入口 AI 筛选 创作者 信息聚合 内容推荐"
+  },
+  {
+    "id": "lesson-job-board",
+    "name": "把分散在多处的岗位放进一个入口",
+    "url": "https://levels.io/remote-ok/",
+    "source": "Pieter Levels",
+    "fact": "Remote OK 的作者回顾了从找不到远程岗位到聚合多个来源的过程，说明了为何保留来源跳转，以及怎样根据反馈调整标签筛选。",
+    "tags": "Remote OK 远程职位 聚合 搜索 筛选 垂直社区 招聘 jobs curation"
+  },
+  {
+    "id": "lesson-finish",
+    "name": "项目总做不完，试着给发布设个期限",
+    "url": "https://levels.io/12-startups-12-months/",
+    "source": "Pieter Levels",
+    "fact": "作者给自己设了每月上线一个项目的挑战，讨论完美主义和迟迟不发布的问题。可以给自己的样品定一个交付日，到期让真实用户试一次。",
+    "tags": "独立开发 完美主义 发布节奏 试验 最小可行产品 launch challenge Pieter Levels"
+  },
+  {
+    "id": "lesson-manual",
+    "name": "第一批用户值得亲自服务",
+    "url": "https://www.paulgraham.com/ds.html",
+    "source": "Paul Graham",
+    "fact": "文章讲早期创始人怎样主动寻找用户、亲手解决问题。可以先为一个人完整地做一遍服务，记下最花时间的环节，再考虑要不要自动化。",
+    "tags": "YC 手工交付 种子用户 早期客户 人工服务 do things that do not scale"
+  },
+  {
+    "id": "lesson-problem",
+    "name": "为什么自己碰到的麻烦值得记下来？",
+    "url": "https://paulgraham.com/startupideas.html",
+    "source": "Paul Graham",
+    "fact": "文章从亲身遇到的问题谈如何发现创业机会，也讨论创始人自己想要且能够动手实现的东西。把最近一次卡住的经历写成具体情境。",
+    "tags": "问题日记 个人痛点 创业机会 实际场景 创业想法 problem discovery"
+  },
+  {
+    "id": "lesson-recommendation",
+    "name": "什么时候值得花力气扩大推广？",
+    "url": "https://blog.samaltman.com/before-growth",
+    "source": "Sam Altman",
+    "fact": "作者建议在追求增长前关注用户是否愿意主动向别人推荐。可以问试用者上一次把样品转给了谁、当时想帮对方解决什么。",
+    "tags": "种子用户 推广 自媒体 增长 复购 口碑 转介绍 retention word of mouth"
+  },
+  {
+    "id": "lesson-users-video",
+    "name": "用户访谈，怎么听到真实经历？",
+    "url": "https://www.youtube.com/watch?v=z1iF1c8w5Lg",
+    "source": "YC Startup School",
+    "fact": "YC 官方课程目录列出 Gustaf Alströmer 主讲的用户访谈课。看课前可准备一个问题，请对方还原上次碰到麻烦时具体做了什么。",
+    "tags": "访谈 需求验证 用户研究 YC Startup School How To Talk To Users Gustaf Alströmer YouTube",
+    "fallback": "https://www.ycombinator.com/blog/startup-school-videos"
+  },
+  {
+    "id": "lesson-partner-brief",
+    "name": "让潜在搭档看懂你做过什么",
+    "url": "https://www.ycombinator.com/library/Dw-how-to-make-your-co-founder-matching-profile-stand-out",
+    "source": "YC Startup Library",
+    "fact": "YC 说明如何填写创始人匹配资料，包括在背景介绍里清晰呈现过往经历。可以整理一页搭档招募说明，写下做过的项目和需要补上的技能。",
+    "tags": "合作伙伴 合伙人招募 个人资料 团队 cofounder matching"
+  }
+]

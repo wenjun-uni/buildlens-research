@@ -1,0 +1,28 @@
+{
+  "sections": {
+    "creator": "创造者背景",
+    "pain": "需求来源",
+    "insight": "产品洞察",
+    "solution": "解决方案",
+    "stack": "工具与模型",
+    "prompt": "原始提示词",
+    "build": "开发过程",
+    "cost": "时间与成本",
+    "distribution": "流量与获客",
+    "revenue": "商业模式与收入",
+    "replicate": "最小复现",
+    "adapt": "可迁移的点"
+  },
+  "roles": {
+    "nocode": "不用写代码",
+    "developer": "做技术验证",
+    "founder": "试首单需求"
+  },
+  "kinds": {
+    "observed": "页面可见",
+    "author": "本人自述",
+    "reported": "第三方转述",
+    "analysis": "编辑分析",
+    "unknown": "资料不足"
+  }
+}

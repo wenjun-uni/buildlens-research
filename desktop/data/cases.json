@@ -1,0 +1,891 @@
+[
+  {
+    "schemaVersion": 1,
+    "slug": "hackertube",
+    "name": "HackerTube",
+    "by": "Andrej Karpathy",
+    "category": "信息筛选",
+    "checkedAt": "2026-12-17",
+    "question": "只说了一句话，AI 就在两小时内做完了整个网站？",
+    "verdict": {
+      "text": "约两小时是作者估计。他还创建了密钥、开通服务器、购买域名，并交代了部署工作。全程只有一次对话的说法没有依据。",
+      "kind": "analysis",
+      "refs": [
+        "A",
+        "B"
+      ]
+    },
+    "constraint": "能直接利用十多年的社区判断，比把提示词缩短更难复制。先找出你信任的群体。",
+    "sources": [
+      {
+        "id": "A",
+        "name": "作者博客 · 2026-10-31",
+        "url": "https://karpathy.bearblog.dev/hacker-tube/",
+        "at": "开场任务、工作流及文末 EDIT 中的人工操作"
+      },
+      {
+        "id": "B",
+        "name": "作者在 Hacker News 的说明",
+        "url": "https://news.ycombinator.com/item?id=50319510",
+        "at": "首帖中的 39,834 及作者回复中的 504M"
+      },
+      {
+        "id": "C",
+        "name": "HackerTube 产品页",
+        "url": "https://hackertube.org/",
+        "at": "分类、稍后观看及历史记录入口"
+      }
+    ],
+    "sections": {
+      "creator": {
+        "text": "Karpathy 从自己的观看体验出发，亲自定义了候选视频的来源和浏览形式。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "pain": {
+        "text": "他周五晚上想找一段好视频，首页却反复出现相似题材，封面也让他失望。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "insight": {
+        "text": "他已经知道信任哪个社区。把社区成员的历史判断整理出来，可以省去从零训练个人推荐器的第一轮投入。",
+        "kind": "analysis",
+        "refs": [
+          "A"
+        ]
+      },
+      "solution": {
+        "text": "汇总 39,834 条推荐评论对应的 6,454 个视频，分为 150 个主题，用中点画面替代上传的缩略图。",
+        "kind": "author",
+        "refs": [
+          "A",
+          "B"
+        ]
+      },
+      "stack": {
+        "text": "作者使用 Mac 版 Claude Code，默认 Opus 5.5、中等强度。工作流里另用 Sonnet 标注候选评论。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "prompt": {
+        "text": "初始任务意译：依据 Hacker News 历年推荐的视频做一个 YouTube 式网站。原文可回查，完整对话没有随文提供。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "build": {
+        "text": "下载并过滤评论，再分类标注、合并视频和制作浏览页。作者处理外部账号与基础设施，随后要求 AI 部署和优化。",
+        "kind": "author",
+        "refs": [
+          "A",
+          "B"
+        ]
+      },
+      "cost": {
+        "text": "约两小时。作者另称输入约 5.04 亿 token，约九成命中缓存，输出约 760 万。订阅支出和完整账单未知。",
+        "kind": "author",
+        "refs": [
+          "A",
+          "B"
+        ]
+      },
+      "distribution": {
+        "text": "博客和 Hacker News 能找到发布记录。这只能证明发布渠道，无法推断各渠道带来的注册或收入。",
+        "kind": "observed",
+        "refs": [
+          "A",
+          "B"
+        ]
+      },
+      "revenue": {
+        "text": "所列材料没有给出收入、利润或付费人数。不能填成零。",
+        "kind": "unknown",
+        "refs": []
+      },
+      "replicate": {
+        "text": "先取十条讨论，保留推荐理由与链接，区分正向、反对和无法判断。比较人工选片和这份清单。",
+        "kind": "analysis",
+        "refs": [
+          "A",
+          "B"
+        ]
+      },
+      "adapt": {
+        "text": "把视频换成 AI 实战教程。值得先试的是用户是否会按推荐理由选片；老内容占优时增加近期试验区。",
+        "kind": "analysis",
+        "refs": [
+          "A"
+        ]
+      }
+    },
+    "metric": null,
+    "experiments": {
+      "nocode": {
+        "minutes": 15,
+        "action": "从自己收藏中挑 5 条有明确推荐语的视频，去掉 2 条只有标题和链接的。",
+        "deliverable": "一张包含三条链接和各自用途的片单",
+        "signal": "第二天能否在 60 秒内挑出一条并说出预期收获？",
+        "ifNot": "仍然选不出，就把栏目改成“能解决什么任务”。"
+      },
+      "developer": {
+        "minutes": 15,
+        "action": "手写 10 条含重复网址、质疑与推荐的样本，用脚本统一视频标识，再人工核对标签。",
+        "deliverable": "带预期结果和实际结果的十行表",
+        "signal": "反对意见被误收为推荐的条数为 0，重复链接能合并。",
+        "ifNot": "把不确定语句送到待复核列表，先不增加样本量。"
+      },
+      "founder": {
+        "minutes": 15,
+        "action": "挑一个细分领域，准备普通热门片单和附理由的专家片单，各三条。",
+        "deliverable": "两份可供盲选的清单与同一条观察问题",
+        "signal": "后续请 3 人各选一条，记录谁愿意主动再要下一期。",
+        "ifNot": "若只喜欢封面就先比较相同内容的封面，不开发完整推荐器。"
+      }
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "slug": "fly-pieter",
+    "name": "Fly Pieter",
+    "by": "Pieter Levels",
+    "category": "商业变现",
+    "checkedAt": "2026-12-17",
+    "question": "“17 天 100 万美元”是已经收到的钱吗？",
+    "verdict": {
+      "text": "不能据此认定到账。作者使用 ARR 这个年化口径。站点能看到广告和付费机型，哪些交易会续费、净利润多少都不能从标价推出。",
+      "kind": "analysis",
+      "refs": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "constraint": "作者在 X 上公开开发。没有同样的分发渠道时，应先验证陌生人是否愿意试第二次。",
+    "sources": [
+      {
+        "id": "A",
+        "name": "Pieter Levels 的开发回顾",
+        "url": "https://levels.io/fly-pieter-com-vibecoded-flight-simulator/",
+        "at": "标题、动机以及 2025 年 2 月 22 日开工记录"
+      },
+      {
+        "id": "B",
+        "name": "Fly Pieter 产品页",
+        "url": "https://fly.pieter.com/",
+        "at": "Cursor 与 ThreeJS 署名、广告入口、机型价格"
+      },
+      {
+        "id": "C",
+        "name": "Would it work? 后续复盘",
+        "url": "https://wouldit.work/case-studies/fly-pieter",
+        "at": "Key takeaways 与 Timeline，二手观点，不能据此核定当前收入"
+      }
+    ],
+    "sections": {
+      "creator": {
+        "text": "独立开发者 Pieter Levels 记录了他第一次尝试用 AI 制作飞行游戏的过程。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "pain": {
+        "text": "他不想每次先等软件下载和更新，只想打开就能飞。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "insight": {
+        "text": "降低体验前的等待，能让看开发过程的观众立即试用。该机制是否提高付费率仍需验证。",
+        "kind": "analysis",
+        "refs": [
+          "A",
+          "B"
+        ]
+      },
+      "solution": {
+        "text": "网页提供免费试飞，同时设置品牌广告和可选购机型入口。",
+        "kind": "observed",
+        "refs": [
+          "B"
+        ]
+      },
+      "stack": {
+        "text": "游戏首页署名 Cursor 与 Three.js。无法从产品署名确定所有模型版本。",
+        "kind": "observed",
+        "refs": [
+          "B"
+        ]
+      },
+      "prompt": {
+        "text": "复盘转述过一小段起始描述，完整会话和每次修改没有可靠记录。复现时请使用自己编写的指令。",
+        "kind": "reported",
+        "refs": [
+          "C"
+        ]
+      },
+      "build": {
+        "text": "作者称 2025 年 2 月 22 日开始，在 X 上公开展示了不少开发过程。整个原型与商业化各自的确切工时未知。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "cost": {
+        "text": "本次没有取得开发总成本、服务器账单、退款或获客支出。",
+        "kind": "unknown",
+        "refs": []
+      },
+      "distribution": {
+        "text": "作者说传播主要伴随 X 上的公开开发。没有独立的流量归因或转化明细。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "revenue": {
+        "text": "作者称第 17 天达到 100 万美元 ARR。二手复盘质疑一次性交易的经常性，不能据此倒算实收或断言现收入为零。",
+        "kind": "author",
+        "refs": [
+          "A",
+          "C"
+        ]
+      },
+      "replicate": {
+        "text": "先把一个常用服务的首次体验缩成一次点击，比较体验前后的操作步数，再考虑收费。",
+        "kind": "analysis",
+        "refs": [
+          "B"
+        ]
+      },
+      "adapt": {
+        "text": "用同一思路改造无须注册就能先试的文档整理工具。先让用户见到一页样例，记录是否愿意带第二份文档回来。",
+        "kind": "analysis",
+        "refs": [
+          "A",
+          "B"
+        ]
+      }
+    },
+    "metric": {
+      "kind": "arr_claim",
+      "amount": 1000000,
+      "currency": "USD",
+      "period": "作者称项目第 17 天达到的年化口径，2025 年",
+      "attribution": "author",
+      "refs": [
+        "A",
+        "C"
+      ],
+      "limit": "未见续费流水；不能当作 17 天累计到账、当期利润或现有收入。"
+    },
+    "experiments": {
+      "nocode": {
+        "minutes": 15,
+        "action": "选一个每天重复打开的工具，记录从起点到第一个可用结果的点击次数，做一张直达链接卡。",
+        "deliverable": "一张前后操作路径对照表",
+        "signal": "按同一任务重走，是否减少至少一步且没有丢掉必要确认？",
+        "ifNot": "若等待主要来自处理过程，改看预览能否提前。"
+      },
+      "developer": {
+        "minutes": 15,
+        "action": "准备同一份静态样例，比较先填表与直接预览的两种网页顺序。",
+        "deliverable": "两条可复测的操作路径",
+        "signal": "在同一设备各走三次，记录看到首个有效结果的中位用时。",
+        "ifNot": "若差异很小，检查首屏内容是否正是用户需要的。"
+      },
+      "founder": {
+        "minutes": 15,
+        "action": "把卖给用户的功能和卖给赞助商的展示位分别写成两句报价，标明一次性或可续期。",
+        "deliverable": "两份假设报价与一张收入分类表",
+        "signal": "后续找一类潜在买家问是否愿意约试用，并确认其预期购买周期。",
+        "ifNot": "没有复购证据就按一次性计价验证，避免年化外推。"
+      }
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "slug": "genaipi",
+    "name": "GenAIPI",
+    "by": "Jon Cheney",
+    "category": "企业服务",
+    "checkedAt": "2026-12-17",
+    "question": "不会写代码，400 美元内做出产品，五天就能拿到 1.5 万美元首单？",
+    "verdict": {
+      "text": "Replit 的访谈转述了创始人的成本和首单说法。他有创业经历。外包报价、原型成本、首客金额和每月服务价各自代表不同的事。",
+      "kind": "analysis",
+      "refs": [
+        "A",
+        "B"
+      ]
+    },
+    "constraint": "创始人此前经营、融资并出售过企业。复制评估表相对容易，获得企业对交付能力的信任需要另外验证。",
+    "sources": [
+      {
+        "id": "A",
+        "name": "Replit 客户访谈",
+        "url": "https://replit.com/customers/genaipi",
+        "at": "The Challenge、Building with Replit 和 Value Realized"
+      },
+      {
+        "id": "B",
+        "name": "GenAIPI 官网页面",
+        "url": "https://genaipi.org/",
+        "at": "免费评估、服务范围与外聘 AI 负责人起价"
+      }
+    ],
+    "sections": {
+      "creator": {
+        "text": "Jon Cheney 自述不懂编程。厂商访谈同时介绍了他的创业、融资和出售公司经历。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "pain": {
+        "text": "他称收到过 10.5 万美元的建设报价，希望先用更低的投入试做。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "insight": {
+        "text": "可以先让客户指出一个具体流程的瓶颈，以诊断成果换取下一次讨论。原有企业经验会影响成交。",
+        "kind": "analysis",
+        "refs": [
+          "A",
+          "B"
+        ]
+      },
+      "solution": {
+        "text": "产品页把企业评估、预约沟通、流程改造和培训连接起来，客户可以先接触诊断服务。",
+        "kind": "observed",
+        "refs": [
+          "B"
+        ]
+      },
+      "stack": {
+        "text": "创始人说网站、管理后台及产品使用 Replit 构建。具体底层模型未披露。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "prompt": {
+        "text": "所引材料没有提供完整原始提示词。不能把改写的业务诊断问题标成创始人原话。",
+        "kind": "unknown",
+        "refs": []
+      },
+      "build": {
+        "text": "创始人称十分钟左右看到工作版本，一个周末完成搭建。演示版本和长期交付系统的范围没有完整对照。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "cost": {
+        "text": "作者称周末搭建支出低于 400 美元。外包报价的范围、人力及长期维护成本不明，不能直接算节约比例。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "distribution": {
+        "text": "所列材料未交代第一位客户来自何处。现有咨询入口不能证明历史首单来源。",
+        "kind": "unknown",
+        "refs": []
+      },
+      "revenue": {
+        "text": "受访者称五天内拿到首位客户，金额为 1.5 万美元。未披露回款进度、毛利及是否续费。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "replicate": {
+        "text": "用匿名样本先做一份流程诊断，写清人工判断点和交付范围。先看客户是否愿意提供第二份样本。",
+        "kind": "analysis",
+        "refs": [
+          "B"
+        ]
+      },
+      "adapt": {
+        "text": "可以把通用评估缩小成“销售跟进记录的漏项检查”。先交付一份可修改的检查表。",
+        "kind": "analysis",
+        "refs": [
+          "B"
+        ]
+      }
+    },
+    "metric": {
+      "kind": "first_customer",
+      "amount": 15000,
+      "currency": "USD",
+      "period": "创始人所说的上线初期五天内首客，具体年月未披露",
+      "attribution": "author",
+      "refs": [
+        "A"
+      ],
+      "limit": "首位客户金额不代表已回款、月收入、合同周期或利润。"
+    },
+    "experiments": {
+      "nocode": {
+        "minutes": 15,
+        "action": "选一个熟悉的重复任务，写下开始条件、输入、耗时、常见错误、谁来确认。",
+        "deliverable": "一页五问诊断和一条试点建议",
+        "signal": "接手人能否说清第一步和哪个环节必须由人确认？",
+        "ifNot": "仍然含糊就只保留出现频率最高的一项错误。"
+      },
+      "developer": {
+        "minutes": 15,
+        "action": "用三份虚构的工作记录做字段缺失检查；两份含错，一份完整。",
+        "deliverable": "一份标注缺失字段和原文位置的检查结果",
+        "signal": "两处预设缺失都能找出，完整记录无误报。",
+        "ifNot": "先补上字段规则与允许为空的例外。"
+      },
+      "founder": {
+        "minutes": 15,
+        "action": "选一个细分岗位，把一次诊断写成明确的交付物和一次性试单条件。",
+        "deliverable": "一页试点范围、客户输入和验收方式",
+        "signal": "后续让目标用户选择是否提供一份脱敏样本、约时间复盘。",
+        "ifNot": "若只愿听演示，先问现有流程哪一步真的损失时间。"
+      }
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "slug": "geosports",
+    "name": "GeoSports",
+    "by": "Frank Mike Smith",
+    "category": "内容增长",
+    "checkedAt": "2026-12-17",
+    "question": "八小时写出的产品，月入四万美元全靠订阅？",
+    "verdict": {
+      "text": "采访里提到首日约八小时，次日还在继续。受访者说当时大头来自广告，不能把月度口径改成订阅 MRR，也无法由此确定单款产品净利。",
+      "kind": "analysis",
+      "refs": [
+        "A",
+        "B"
+      ]
+    },
+    "constraint": "作者原有体育内容受众，并能邀请行业人士出题。流量路径和代码工时应分别估计。",
+    "sources": [
+      {
+        "id": "A",
+        "name": "Starter Story 访谈 · 2026-09-27",
+        "url": "https://www.starterstory.com/stories/i-built-this-website-in-8-hours-with-claude-now-it-makes-40k-month",
+        "at": "01:24 收入，05:11 受众，07:27 开发，08:10 技术，10:35 传播，11:42 再增长"
+      },
+      {
+        "id": "B",
+        "name": "Geo Sports 产品页",
+        "url": "https://geosports.app/",
+        "at": "每日五题、结果页和 GeoGames Pro 入口"
+      }
+    ],
+    "sections": {
+      "creator": {
+        "text": "Frank 是体育内容创作者。他在访谈里说已有数百万社媒粉丝，过去没有软件开发背景。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "pain": {
+        "text": "他在玩地图定位题时想到加入体育知识，把自己熟悉的题材和每天一轮的节奏结合。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "insight": {
+        "text": "每日同题使朋友之间有比较理由。首发关注和次日回访需要两套不同证据。",
+        "kind": "analysis",
+        "refs": [
+          "A",
+          "B"
+        ]
+      },
+      "solution": {
+        "text": "公开页面展示每天五道体育地理题、统计、分组及付费升级入口。",
+        "kind": "observed",
+        "refs": [
+          "B"
+        ]
+      },
+      "stack": {
+        "text": "访谈提到 Claude、Vercel、MapLibre、Upstash Redis、Google Sheets 和 Stripe。工具对应生成、托管、地图、排行、题库与支付。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "prompt": {
+        "text": "07:27 段落概述先研究参照产品并写规格。没有可回放的完整提示词，复现时改用新题材和原创规则。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "build": {
+        "text": "作者说周日投入约八小时，周一继续，之后才分享。用表格管理内容，先用可转发的网页测试。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "cost": {
+        "text": "访谈提及付费工具和域名，未核实含题目维护、服务、人员等在内的总支出。",
+        "kind": "unknown",
+        "refs": []
+      },
+      "distribution": {
+        "text": "先分享给亲友，看到转发后在社交平台继续发布。后来邀请体育人士参与出题并分享。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "revenue": {
+        "text": "访谈中自述当时约 4 万美元月度收入，广告占大头，还有 Pro 订阅。对话涉及关联产品且广告统计期有限，单产品实收、利润和稳定性均待核实。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "replicate": {
+        "text": "先用自己的专业内容制作一张可以分享的每日练习表，观察是否有人主动转发并要求第二期。",
+        "kind": "analysis",
+        "refs": [
+          "B"
+        ]
+      },
+      "adapt": {
+        "text": "选一个垂直社区，邀请成员贡献一条原创题并署名，分别看首次参与、分享和隔日回访。",
+        "kind": "analysis",
+        "refs": [
+          "A",
+          "B"
+        ]
+      }
+    },
+    "metric": {
+      "kind": "monthly_claim",
+      "amount": 40000,
+      "currency": "USD",
+      "period": "2026-09-27 发布的访谈所述当时月度规模，约数",
+      "attribution": "author",
+      "refs": [
+        "A"
+      ],
+      "limit": "广告与订阅混合，统计周期和单款归属待查，不能视为订阅 MRR、利润或当前实收。"
+    },
+    "experiments": {
+      "nocode": {
+        "minutes": 15,
+        "action": "从你熟悉的行业写出三条原创判断题，附答案来源，发送前先自测。",
+        "deliverable": "一页可复制的练习单和答案页",
+        "signal": "后续让 3 人独立试答，记录谁主动问下一期。",
+        "ifNot": "如果答案有争议，先改来源或缩小主题。"
+      },
+      "developer": {
+        "minutes": 15,
+        "action": "准备一份原创内容表，模拟同一天重复打开两次以及次日再打开。",
+        "deliverable": "输入日期与内容 ID 的对照测试",
+        "signal": "同一天两次结果相同，次日按预期更换，缺题时说明原因。",
+        "ifNot": "先修复日期和缺题处理，暂不开发排行。"
+      },
+      "founder": {
+        "minutes": 15,
+        "action": "准备两种小样，一版个人制作，另一版预留嘉宾署名位，列出目标邀约对象。",
+        "deliverable": "一页联合策划邀约草案",
+        "signal": "征得同意后观察是否有人愿意出一题并主动转发。",
+        "ifNot": "无人愿意参与就问制作负担在哪里，先不押注广告。"
+      }
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "slug": "llm-wiki",
+    "name": "LLM Wiki",
+    "by": "Andrej Karpathy",
+    "category": "知识管理",
+    "checkedAt": "2026-12-17",
+    "question": "给 AI 一堆收藏，就能自动得到值得信任的知识库吗？",
+    "verdict": {
+      "text": "作者给的是维护方法。原始材料、可更新的笔记和写作规则各有分工，人还要选资料、查出处和处理矛盾。",
+      "kind": "analysis",
+      "refs": [
+        "A"
+      ]
+    },
+    "constraint": "工具可以处理格式，结论质量仍受你选择的材料和纠错方式影响。",
+    "sources": [
+      {
+        "id": "A",
+        "name": "作者公开说明 · 2026-04-04",
+        "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+        "at": "Architecture、Operations、Indexing and logging"
+      }
+    ],
+    "sections": {
+      "creator": {
+        "text": "Karpathy 公开自己的长期研究笔记方法，并描述同时使用 AI 助手与 Obsidian。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "pain": {
+        "text": "一次性的对话难以让过去读过的材料持续参与新问题。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "insight": {
+        "text": "与其不断生成新文件，更新同一主题的解释并记录证据变化，能减少重复整理。",
+        "kind": "analysis",
+        "refs": [
+          "A"
+        ]
+      },
+      "solution": {
+        "text": "文档描述三层结构。保留不可随意改写的原件；维护可更新的主题笔记；另存约束写作与引用的规则。",
+        "kind": "observed",
+        "refs": [
+          "A"
+        ]
+      },
+      "stack": {
+        "text": "作者使用 Obsidian 查看成果，文档列出 Codex 的 AGENTS.md 和 Claude Code 的 CLAUDE.md 作为规则文件例子。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "prompt": {
+        "text": "公开材料是可交给助手的设计说明。不要将整篇说明冒充某次执行的逐字提示词。",
+        "kind": "observed",
+        "refs": [
+          "A"
+        ]
+      },
+      "build": {
+        "text": "逐份导入，更新索引与相关页面，带引用回答问题，保留有价值的问答，定期检查矛盾和过期记录。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "cost": {
+        "text": "没有完整维护工时和调用账单。一次导入可能牵动多页，成本要靠小样实测。",
+        "kind": "unknown",
+        "refs": []
+      },
+      "distribution": {
+        "text": "方法以公开 Gist 发布。浏览或讨论不能证明活跃使用或付费意愿。",
+        "kind": "observed",
+        "refs": [
+          "A"
+        ]
+      },
+      "revenue": {
+        "text": "所列资料未披露该方法对应的商业收入。",
+        "kind": "unknown",
+        "refs": []
+      },
+      "replicate": {
+        "text": "找一篇作者原文和一篇对它的转述，选一条容易误传的数字，制作一页可回查的判断记录。",
+        "kind": "analysis",
+        "refs": [
+          "A"
+        ]
+      },
+      "adapt": {
+        "text": "给产品团队做“历史承诺变更簿”。每次改口都记录原始日期、旧说法、新证据与保留的疑问。",
+        "kind": "analysis",
+        "refs": [
+          "A"
+        ]
+      }
+    },
+    "metric": null,
+    "experiments": {
+      "nocode": {
+        "minutes": 15,
+        "action": "把原文和一条二手转述分别贴进两个文档，标出一条冲突。",
+        "deliverable": "一张带两个原文入口、旧说法和新结论的笔记",
+        "signal": "关掉来源再打开，能在 60 秒内找回支撑结论的句子吗？",
+        "ifNot": "找不到就给每条判断增加段落或时间定位。"
+      },
+      "developer": {
+        "minutes": 15,
+        "action": "对同一份短文连续导入两次，再导入一份更正声明。",
+        "deliverable": "三个步骤的索引差异和版本变化",
+        "signal": "重复导入不新增相同结论；更正后能回查旧依据。",
+        "ifNot": "先按内容摘要去重，并把更正建成新版本。"
+      },
+      "founder": {
+        "minutes": 15,
+        "action": "选三份公开的产品更新说明，拟一份月度变化小报。",
+        "deliverable": "一页列明变化、影响对象和应做决定的样刊",
+        "signal": "后续请潜在读者指出一条可据此改变的具体决定。",
+        "ifNot": "若读者只说有趣，缩小到一个真实决策。"
+      }
+    }
+  },
+  {
+    "schemaVersion": 1,
+    "slug": "hackerbooks",
+    "name": "HackerBooks",
+    "by": "roansh",
+    "category": "信息筛选",
+    "checkedAt": "2026-12-17",
+    "question": "有人批评一本书，也会把它推上推荐榜吗？",
+    "verdict": {
+      "text": "首发帖承认当时统计提及。当前说明区分推荐和提及，把负面意见直接算成推荐已经不能概括现行规则。",
+      "kind": "analysis",
+      "refs": [
+        "A",
+        "B"
+      ]
+    },
+    "constraint": "多义书名、同名影视和态度识别都可能出错。模型之间意见一致也不能直接当成人工准确率。",
+    "sources": [
+      {
+        "id": "A",
+        "name": "作者首发帖",
+        "url": "https://news.ycombinator.com/item?id=50326821",
+        "at": "首帖说明含批评的提及也计入"
+      },
+      {
+        "id": "B",
+        "name": "HackerBooks 现行方法",
+        "url": "https://hackerbooks.org/about",
+        "at": "How it was built、How books are ranked，查阅于 2026-12-17"
+      },
+      {
+        "id": "C",
+        "name": "书架首页",
+        "url": "https://hackerbooks.org/",
+        "at": "Top recommended、Most discussed 两个入口"
+      }
+    ],
+    "sections": {
+      "creator": {
+        "text": "Hacker News 用户 roansh 介绍自己如何把视频推荐的思路迁移到书籍。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "pain": {
+        "text": "读者想直接找书，却要先在分散讨论里辨认哪些文字是书名。",
+        "kind": "author",
+        "refs": [
+          "A"
+        ]
+      },
+      "insight": {
+        "text": "高频提及能反映讨论度。要判断是否值得读，还要区分发言态度和不同推荐者。",
+        "kind": "analysis",
+        "refs": [
+          "A",
+          "B"
+        ]
+      },
+      "solution": {
+        "text": "官网区分推荐榜和讨论榜，方法页解释推荐者、中性提及及批评的计法。",
+        "kind": "observed",
+        "refs": [
+          "B",
+          "C"
+        ]
+      },
+      "stack": {
+        "text": "首发帖称使用 Claude Opus 5.5。方法页还写明 Open Library 作品匹配、歧义处理和 Sonnet 5.5 态度标注。",
+        "kind": "author",
+        "refs": [
+          "A",
+          "B"
+        ]
+      },
+      "prompt": {
+        "text": "原始对话没有在所列页面完整披露。发布帖说明借鉴来源，不能据此还原完整提示词。",
+        "kind": "unknown",
+        "refs": []
+      },
+      "build": {
+        "text": "从讨论中抽取候选书名，对应稳定作品编号，回查更多提及，消除歧义并给每条提及分类。页面称抽样 400 条时两模型一致率 85%，没有提供人工真值准确率。",
+        "kind": "author",
+        "refs": [
+          "B"
+        ]
+      },
+      "cost": {
+        "text": "仅知购买域名等操作，完整调用账单和维护成本未核实。",
+        "kind": "unknown",
+        "refs": []
+      },
+      "distribution": {
+        "text": "作者在 Show HN 发帖征求漏书和误匹配反馈。投票热度无法推算付费人数。",
+        "kind": "observed",
+        "refs": [
+          "A"
+        ]
+      },
+      "revenue": {
+        "text": "所列资料没有提供可确认的项目收入。",
+        "kind": "unknown",
+        "refs": []
+      },
+      "replicate": {
+        "text": "用十条评论做一张双榜单，分别按提及量和独立推荐人数排序，核对同一人重复发言的处理。",
+        "kind": "analysis",
+        "refs": [
+          "B"
+        ]
+      },
+      "adapt": {
+        "text": "把书单换成开源工具清单。给每条推荐保留版本、使用条件与反对意见，方便用户检查适用性。",
+        "kind": "analysis",
+        "refs": [
+          "B"
+        ]
+      }
+    },
+    "metric": null,
+    "experiments": {
+      "nocode": {
+        "minutes": 15,
+        "action": "选三本书并找出至少一条批评，手工记录发言人和态度。",
+        "deliverable": "一张讨论榜和一张推荐榜",
+        "signal": "能否解释一次名次变化，且批评没有计作赞同？",
+        "ifNot": "把有歧义的评论单独放置，不强行排序。"
+      },
+      "developer": {
+        "minutes": 15,
+        "action": "构造同名书与电影、同一人重复推荐、否定推荐各一条，写出期望。",
+        "deliverable": "四组输入与预期标签",
+        "signal": "同一人正面推荐只计一次，电影和否定意见不增加推荐数。",
+        "ifNot": "保存不确定记录，增加上下文再判断。"
+      },
+      "founder": {
+        "minutes": 15,
+        "action": "替一个读书会制作两版选书单，说明各自依据。",
+        "deliverable": "两份原型和一个真实选择问题",
+        "signal": "后续请组织者据此挑一本下月共读书，记录其看重的理由。",
+        "ifNot": "若更看重难度和页数，先补足选书条件。"
+      }
+    }
+  }
+]

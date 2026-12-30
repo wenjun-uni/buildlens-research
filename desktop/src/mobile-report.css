@@ -1,0 +1,368 @@
+@media (max-width: 900px) {
+  .report.bl-study {
+    --rp-pad: clamp(14px, 4vw, 22px);
+    --rp-gap: clamp(12px, 3vw, 18px);
+    max-width: 100%;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    overflow-wrap: anywhere;
+  }
+  .bl-study .bl-card {
+    padding: var(--rp-pad);
+    border-radius: 16px;
+  }
+  .bl-study .bl-toolbar {
+    margin-bottom: 16px;
+    gap: 6px;
+  }
+  .bl-study .bl-toolbar > .flex {
+    gap: 7px;
+  }
+  .bl-study .bl-toolbar > .flex > button {
+    padding-inline: clamp(9px, 2.8vw, 17px);
+    gap: 6px;
+  }
+  .bl-study :is(.primary, .secondary, .icon, .subtle),
+  .bl-study .bl-fold > summary,
+  .dossier :is(.icon, .subtle) {
+    min-height: 44px;
+  }
+  .bl-study .icon,
+  .dossier .icon {
+    min-width: 44px;
+  }
+  .bl-study .report-title .bl-meta {
+    gap: 4px 9px;
+    align-items: baseline;
+  }
+  .bl-study .report-title .bl-meta > span + span::before {
+    margin-right: 9px;
+  }
+  .bl-study.report .report-title h1 {
+    font-size: clamp(20px, 5.7vw, 24px);
+    line-height: 1.44;
+    text-wrap: pretty;
+  }
+  .bl-study .coverage-strip {
+    gap: 3px 12px;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  .bl-study .coverage-strip b {
+    color: var(--rp-mint);
+  }
+  .bl-study.report .tabs {
+    display: grid;
+    grid-template-columns: 1fr 1.45fr 1fr;
+    gap: clamp(4px, 2vw, 12px);
+    margin: 10px 0 var(--rp-gap);
+    top: calc(var(--bar, 0px) + env(safe-area-inset-top, 0px));
+    overflow: visible;
+  }
+  .bl-study.report .tabs button {
+    min-height: 48px;
+    padding: 10px 0;
+    font-size: clamp(13px, 3.8vw, 15px);
+    text-align: center;
+    line-height: 1.5;
+    white-space: normal;
+  }
+  .bl-study .bl-card h2 {
+    font-size: 17px;
+    gap: 7px;
+    line-height: 1.5;
+  }
+  .bl-study .bl-card.bl-study-lead h2 {
+    margin-top: 8px;
+    font-size: clamp(20px, 5.3vw, 24px);
+    text-wrap: pretty;
+  }
+  .bl-study .bl-card p {
+    line-height: 1.8;
+    font-size: 15px;
+    margin-top: 8px;
+  }
+  .bl-study .bl-card :is(.bl-bound, .bl-caption, .bl-caution, small) {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+  .bl-study .bl-card blockquote,
+  .bl-study .bl-comment,
+  .bl-study .bl-price-summary,
+  .bl-study .bl-amount {
+    margin-top: 13px;
+    padding: 12px;
+  }
+  .bl-study .bl-cite {
+    display: inline-block;
+    min-width: 28px;
+    margin: 1px 2px;
+    text-align: center;
+    background: #65f4d312;
+    border-radius: 5px;
+    line-height: 1.9;
+  }
+  .bl-study .bl-card > .bl-between {
+    gap: 4px 8px;
+  }
+  .bl-study .bl-study-sample .flex {
+    gap: 10px;
+    margin-left: auto;
+  }
+  .bl-study .bl-specimen,
+  .bl-study .bl-study-sample textarea {
+    margin-top: 12px;
+    padding: 12px;
+  }
+  .bl-study .bl-specimen p {
+    font-size: 14px;
+    line-height: 1.76;
+  }
+  .bl-study .bl-study-sample textarea {
+    font-size: 16px;
+    max-height: 48vh;
+    scroll-margin-top: calc(var(--bar, 0px) + 58px);
+  }
+
+  /* Only a wide table should pan; the surrounding report stays in place. */
+  .bl-study .bl-grid-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+  }
+  .bl-study .bl-grid-scroll table {
+    font-size: 13px;
+  }
+  .bl-study .bl-grid-scroll :is(th, td) {
+    min-width: 6em;
+    max-width: 18em;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .bl-study .bl-grid-scroll th {
+    background: #29233f;
+  }
+  .bl-study .bl-fold {
+    margin-top: 10px;
+  }
+  .bl-study .bl-card.bl-audit {
+    margin-top: 0;
+    padding-block: 6px;
+  }
+  .bl-study .bl-card.bl-audit[open] {
+    padding-bottom: var(--rp-pad);
+  }
+  .bl-study .bl-fold > summary {
+    background: none;
+    padding: 6px 0;
+    color: #d5e1f4;
+  }
+  .bl-study .bl-fold > summary svg {
+    flex-shrink: 0;
+    color: var(--rp-mint);
+  }
+
+  .bl-study .bl-filters {
+    margin-top: 14px;
+    gap: 8px;
+  }
+  .bl-study .bl-filters button {
+    min-height: 42px;
+    padding: 7px 12px;
+  }
+  .bl-study .bl-sources .bl-between {
+    align-items: flex-start;
+    flex-wrap: nowrap;
+  }
+  .bl-study .bl-sources .bl-between > .bl-meta {
+    flex: 1;
+    padding-block: 4px;
+    gap: 3px 8px;
+    line-height: 1.55;
+  }
+  .bl-study .bl-sources .bl-between > .flex {
+    flex: none;
+    gap: 4px;
+  }
+  .bl-study .bl-sources h3 {
+    margin-top: 4px;
+  }
+  .bl-study .bl-sources .quietlink,
+  .bl-study .bl-peer .quietlink {
+    line-height: 1.65;
+    text-decoration: underline;
+    text-decoration-color: #65f4d355;
+    text-underline-offset: 4px;
+  }
+  .bl-study .source-search {
+    padding: 12px;
+    border-radius: 10px;
+  }
+  .bl-study .web-entry {
+    flex-wrap: wrap;
+    padding: 12px;
+    gap: 4px;
+  }
+  .bl-study .web-entry > button {
+    margin-left: auto;
+  }
+
+  .bl-study .bl-money {
+    gap: 14px 12px;
+    margin-top: 16px;
+  }
+  .bl-study .bl-money label {
+    align-content: end;
+    gap: 6px;
+    line-height: 1.5;
+  }
+  .bl-study .bl-money input[type='number'],
+  .bl-study .sheet input:not([type='checkbox']) {
+    min-height: 46px;
+    padding-inline: 11px;
+    font-size: 16px;
+    scroll-margin-top: calc(var(--bar, 0px) + 56px);
+  }
+  .bl-study .bl-amount strong {
+    font-size: clamp(22px, 6.5vw, 29px);
+    line-height: 1.4;
+  }
+
+  .bl-study .sheet .fields {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    font-size: 14px;
+  }
+  .bl-study .sheet .fields > :is(p, h2 + div) {
+    margin: 0;
+  }
+  .bl-study .sheet .fields > div.small:empty {
+    display: none;
+  }
+  .bl-study .sheet .fields :is(.primary, .secondary) {
+    padding: 10px 12px;
+    white-space: normal;
+    line-height: 1.5;
+    width: 100%;
+  }
+  .report.bl-study .sheet .fields label.flex {
+    flex-wrap: nowrap;
+    gap: 10px;
+    min-height: 44px;
+    line-height: 1.65;
+    align-items: flex-start;
+    padding-block: 8px;
+    overflow-wrap: anywhere;
+  }
+  .bl-study .sheet .fields input[type='checkbox'] {
+    width: 20px;
+    height: 20px;
+    margin: 1px 0 0;
+  }
+  .bl-study .model-list {
+    padding: 4px 12px;
+    max-height: 36vh;
+    max-height: clamp(150px, 36dvh, 360px);
+    border: 1px solid var(--rp-rule);
+  }
+  .bl-study .model-list > div {
+    padding: 4px 0 8px;
+  }
+  .bl-study .model-list > div:last-child {
+    border: none;
+  }
+  .bl-study .model-list small {
+    margin-left: 0;
+    padding-top: 0;
+    font-size: 13px;
+  }
+  .bl-study .sheet .fields details summary {
+    padding-block: 10px;
+  }
+  .sheet[aria-label='导出报告'] .pad,
+  .bl-study .sheet .pad {
+    overflow-wrap: anywhere;
+  }
+  .sheet[aria-label='导出报告'] .formats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+    margin-top: 12px;
+  }
+  .sheet[aria-label='导出报告'] .formats button {
+    min-width: 0;
+    min-height: 68px;
+    padding: 10px;
+    gap: 8px;
+    white-space: normal;
+    line-height: 1.5;
+  }
+  .sheet[aria-label='导出报告'] .formats svg {
+    width: 18px;
+    height: 18px;
+    flex: none;
+  }
+  .sheet[aria-label='导出报告'] .formats small {
+    font-size: 12px;
+    padding-top: 0;
+    line-height: 1.5;
+  }
+  .paper.dossier {
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 15px;
+  }
+  .paper.dossier > .flex {
+    gap: 8px;
+  }
+  .paper.dossier .eyebrow {
+    letter-spacing: 0;
+    font-size: 12px;
+    line-height: 1.55;
+  }
+  .paper.dossier h2 {
+    font-size: 18px;
+    line-height: 1.45;
+    margin: 9px 0 6px;
+  }
+  .paper.dossier .flex:last-child {
+    margin-top: 4px;
+  }
+}
+@media (max-width: 780px) {
+  .bl-study .bl-columns,
+  .bl-study .bl-sources {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 430px) {
+  .bl-study .bl-toolbar > .flex > button {
+    padding-inline: 10px;
+    font-size: 13px;
+  }
+  .bl-study .bl-study-sample .subtle {
+    gap: 4px;
+  }
+  .bl-study .bl-study-sample .bl-between > h2 svg {
+    display: none;
+  }
+  .sheet[aria-label='导出报告'] .formats svg {
+    display: none;
+  }
+  .sheet[aria-label='导出报告'] .formats button {
+    justify-content: center;
+    text-align: center;
+  }
+}
+@media (max-width: 365px) {
+  .bl-study .bl-toolbar > .flex > button > svg {
+    display: none;
+  }
+  .bl-study .bl-toolbar > .flex > button {
+    padding-inline: 8px;
+  }
+  .bl-study .report-title .bl-meta > span + span::before {
+    display: none;
+  }
+  .bl-study .bl-money label {
+    font-size: 12px;
+  }
+}

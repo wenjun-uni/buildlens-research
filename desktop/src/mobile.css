@@ -1,0 +1,796 @@
+.phone-dock,
+.phone-privacy,
+.zen-more .phone-more,
+.zen-more > div > a.phone-extra {
+  display: none;
+}
+.quota-panel .guest-access {
+  font-size: 14px;
+}
+.quota-panel .guest-line {
+  margin-bottom: 12px;
+}
+.quota-panel .guest-refresh {
+  min-height: 40px;
+}
+.quota-panel p {
+  margin: 12px 0;
+}
+@media (min-width: 901px) and (max-width: 995px) {
+  .zen-inner {
+    padding-inline: 14px;
+    gap: 10px;
+  }
+  .zen-inner nav {
+    gap: 11px;
+  }
+  .zen-inner nav a {
+    font-size: 12.5px;
+  }
+  .zen-logo {
+    font-size: 19px;
+  }
+  .zen-utils {
+    gap: 3px;
+  }
+  .hero-body > .askbox {
+    max-width: 63%;
+  }
+}
+@media (max-width: 900px) {
+  :root {
+    --bar: 56px;
+    --gutter: clamp(14px, 4.35vw, 30px);
+    --phone-dock: calc(60px + env(safe-area-inset-bottom, 0px));
+    scroll-padding-top: calc(var(--bar) + 10px);
+    scroll-padding-bottom: calc(var(--phone-dock) + 10px);
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  body {
+    min-width: 0;
+    background:
+      radial-gradient(ellipse 110vw 380px at 90% 6%, #0b1d38, transparent),
+      var(--paper);
+  }
+  button,
+  a,
+  summary,
+  select {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button:active:not(:disabled),
+  a:active,
+  summary:active {
+    opacity: 0.82;
+  }
+  body :is(textarea, select, input:not([type='checkbox'], [type='radio'])) {
+    font-size: 16px !important;
+    min-width: 0;
+    max-width: 100%;
+  }
+  body :is(input, textarea, select) {
+    scroll-margin-block: 18px;
+  }
+  h1,
+  h2,
+  h3,
+  p,
+  .paper,
+  .quietlink,
+  .sheet {
+    overflow-wrap: anywhere;
+  }
+  h1 {
+    font-size: clamp(24px, 6.8vw, 33px);
+    letter-spacing: -0.045em;
+  }
+  h2 {
+    font-size: 20px;
+  }
+  button.primary,
+  button.secondary,
+  .icon {
+    min-height: 42px;
+  }
+  button.icon {
+    min-width: 40px;
+  }
+  #root .canvas {
+    padding: 20px var(--gutter) calc(var(--phone-dock) + 36px);
+    min-height: calc(100dvh - var(--bar));
+  }
+  #root .canvas.landing {
+    padding: 0 0 calc(var(--phone-dock) + 8px);
+  }
+  .stage {
+    margin: 0;
+  }
+  .heading {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 0 0 20px;
+  }
+  .heading h1 {
+    margin: 4px 0 6px;
+  }
+  .heading p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  .heading > *,
+  .heading .flex > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .heading > .flex {
+    flex-wrap: wrap;
+  }
+  .void {
+    padding: 38px 15px;
+    min-width: 0;
+  }
+  .void h2 {
+    font-size: 20px;
+  }
+  .zenith {
+    background: #070c16f5;
+    backdrop-filter: blur(15px);
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  .zen-inner {
+    height: var(--bar);
+    gap: 6px;
+    padding: 0 var(--gutter);
+  }
+  .zen-inner nav,
+  .zen-more .desktop-more {
+    display: none;
+  }
+  .zen-logo {
+    font-size: 21px;
+    letter-spacing: -0.9px;
+    gap: 5px;
+    min-height: 44px;
+  }
+  .zen-logo img {
+    width: 31px;
+    height: 31px;
+  }
+  .zen-utils {
+    gap: 0;
+    margin-right: -8px;
+  }
+  .zen-utils .quick,
+  .zen-more summary {
+    min-width: 42px;
+    width: 42px;
+    height: 44px;
+    background: none;
+    border: 0;
+    color: #d8e6fa;
+    padding: 0;
+    justify-content: center;
+  }
+  .zen-more .phone-more,
+  .zen-utils .quick svg {
+    display: block;
+    height: 21px;
+    width: 21px;
+  }
+  .zen-utils .quick kbd {
+    display: none;
+  }
+  .zen-utils .signal {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    order: -1;
+    font-size: 12px;
+    min-height: 44px;
+    padding: 0 6px;
+    margin-right: 3px;
+  }
+  .zen-utils .signal.linked {
+    color: #85ead6;
+  }
+  .zen-more > div {
+    right: 4px;
+    top: calc(100% + 3px);
+    width: min(246px, 90vw);
+    max-height: calc(100dvh - var(--bar) - var(--phone-dock) - 18px);
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+  .zen-more > div > *:not(hr) {
+    min-height: 46px;
+    font-size: 15px;
+  }
+  .zen-more > div > a[aria-current] {
+    color: var(--pine);
+    background: #203340;
+  }
+  .zen-more > div > a.phone-extra {
+    display: flex;
+  }
+  .phone-dock {
+    position: fixed;
+    bottom: 0;
+    inset-inline: 0;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    z-index: 28;
+    height: var(--phone-dock);
+    padding: 3px max(6px, env(safe-area-inset-right))
+      env(safe-area-inset-bottom, 0px) max(6px, env(safe-area-inset-left));
+    background: #090f1bf5;
+    backdrop-filter: blur(22px) saturate(150%);
+    border-top: 1px solid #91b7f426;
+    box-shadow: 0 -12px 36px #03060c3b;
+  }
+  .phone-dock a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    flex-direction: column;
+    font-size: 11px;
+    line-height: 1.2;
+    color: #a0afc7;
+    font-weight: 500;
+  }
+  .phone-dock a > svg {
+    width: 21px;
+    height: 21px;
+    stroke-width: 1.8;
+  }
+  .phone-dock a[aria-current] {
+    color: #6cefd7;
+  }
+  .phone-dock a[aria-current] svg {
+    filter: drop-shadow(0 0 8px #61e9cf60);
+    stroke-width: 2.1;
+  }
+  body:has(input:focus, textarea:focus, select:focus) .phone-dock {
+    display: none;
+  }
+  .hero {
+    isolation: isolate;
+  }
+  .hero .hero-body,
+  .canvas .homebody {
+    width: calc(100% - var(--gutter) * 2);
+    margin: 0 auto;
+  }
+  .hero .hero-body {
+    padding: 20px 0 0;
+  }
+  .hero-body > * {
+    max-width: 100%;
+  }
+  .hero-body .orbit-label {
+    font-size: 11.5px;
+    gap: 6px;
+    letter-spacing: 0;
+    min-height: 28px;
+  }
+  .hero .hero-body h1 {
+    margin: 10px 0 12px;
+    font-weight: 690;
+    line-height: 1.18;
+    font-size: clamp(31px, 9.4vw, 50px);
+    letter-spacing: -0.047em;
+    width: max-content;
+    filter: drop-shadow(0 2px 10px #030817b5);
+  }
+  .hero .hero-body h1 span {
+    -webkit-background-clip: text;
+  }
+  .hero .hero-body > p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+    width: min(76%, 410px);
+  }
+  .hero .lens-field {
+    inset: 0 0 auto auto;
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+    transform: none;
+    pointer-events: none;
+  }
+  .hero .lens-field canvas {
+    width: clamp(304px, 82vw, 520px);
+    height: auto;
+    top: clamp(85px, 22vw, 110px);
+    left: 84%;
+    translate: -50% -50%;
+    -webkit-mask-image: radial-gradient(ellipse, #000 27%, transparent 69%);
+    mask-image: radial-gradient(ellipse, #000 27%, transparent 69%);
+  }
+  .hero .lens-field :is(.relay, .glints, .lens-switch) {
+    display: none;
+  }
+  .hero .hero-body .guest-access {
+    display: none;
+  }
+  .phone-privacy {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 0;
+    margin: -3px 0 10px;
+    min-height: 32px;
+    font-size: 12px;
+    color: #a8bad0;
+    line-height: 1.5;
+    text-align: left;
+  }
+  .phone-privacy svg {
+    width: 14px;
+    height: 14px;
+  }
+  .phone-privacy svg:first-child {
+    color: #6ee4cc;
+  }
+  .hero .hero-body .askbox {
+    padding: 13px 12px 12px;
+    border-radius: 18px;
+    box-shadow:
+      inset 0 1px 0 #e9faff0c,
+      0 10px 25px #0306083d;
+  }
+  .hero .askbox > textarea,
+  .hero .askbox > textarea:focus {
+    display: block;
+    width: 100%;
+    padding: 2px 3px;
+    min-height: 76px;
+    line-height: 1.55;
+    margin: 0 0 7px;
+    height: 78px;
+    resize: none;
+    max-height: 28dvh;
+  }
+  .hero .askbox > textarea::placeholder {
+    font-size: 16px;
+    line-height: 1.65;
+    color: #95a7c1;
+  }
+  .askbox .condition {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin: 4px 0 12px;
+  }
+  .askbox .condition input:not([type='checkbox']) {
+    padding: 10px;
+    min-height: 44px;
+  }
+  .askbox .ask-actions {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) 42px;
+    gap: 10px 7px;
+    align-items: center;
+  }
+  .ask-actions > .flex {
+    display: contents;
+  }
+  .askbox .choose {
+    grid-row: 1;
+    grid-column: 1/3;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    padding: 3px;
+    border-radius: 12px;
+    min-width: 0;
+  }
+  .askbox .choose .mode {
+    height: 36px;
+    padding: 0 4px;
+    gap: 5px;
+    font-size: 14px;
+    border-radius: 9px;
+    min-width: 0;
+  }
+  .choose .mode svg {
+    width: 16px;
+    height: 16px;
+  }
+  .askbox .rd-mic {
+    grid-column: 3;
+    grid-row: 1;
+    width: 42px;
+    height: 44px;
+    background: #202d40;
+    border: 1px solid #809dc51a;
+    border-radius: 12px;
+    color: #e4eeff;
+  }
+  .askbox .rd-mic[aria-pressed='true'] {
+    background: #663746;
+    color: #ffbe9d;
+  }
+  .askbox .rd-voice-msg {
+    position: static;
+    grid-column: 1/-1;
+    grid-row: 2;
+    max-width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .askbox .rd-voice-msg button {
+    padding: 6px;
+    color: var(--pine);
+  }
+  .askbox .subtle {
+    min-height: 44px;
+    gap: 5px;
+    white-space: nowrap;
+    font-size: 14px;
+  }
+  .askbox .ask-options {
+    grid-column: 1;
+    grid-row: 3;
+    justify-self: start;
+    padding-inline: 3px;
+  }
+  .askbox .icon {
+    grid-column: 1;
+    grid-row: 3;
+    justify-self: end;
+    width: 40px;
+    min-height: 44px;
+    padding: 0;
+  }
+  .ask-actions:has(.icon) .ask-options {
+    margin-right: 42px;
+  }
+  .askbox .launch {
+    grid-column: 2/-1;
+    grid-row: 3;
+    min-height: 46px;
+    font-size: 16px;
+    padding: 0 9px;
+    gap: 9px;
+    white-space: nowrap;
+    border-radius: 12px;
+  }
+  .askbox .launch svg {
+    width: 19px;
+    height: 19px;
+  }
+  .askbox.busy .choose {
+    grid-column: 1/-1;
+  }
+  .askbox .public-catalogue {
+    grid-row: 2;
+    grid-column: 1/-1;
+    justify-content: flex-start;
+    min-height: 36px;
+  }
+  .askbox:has(.public-catalogue) .rd-voice-msg {
+    grid-row: 4;
+  }
+  .askbox .ask-actions:not(:has(.public-catalogue, .rd-voice-msg)) {
+    row-gap: 5px;
+  }
+  .hero-body .working,
+  .hero-body .issue,
+  .hero-body .billing {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  .hero-body .issue button {
+    min-height: 40px;
+  }
+  .hero-body .try {
+    margin: 9px 0 0;
+    gap: 6px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  .hero-body .try > span {
+    display: none;
+  }
+  .hero-body .try button {
+    min-height: 39px;
+    justify-content: center;
+    flex: 1 1 auto;
+    border-radius: 10px;
+    font-size: 13px;
+    white-space: nowrap;
+    color: #b8c7db;
+    background: #111c2d;
+    border: 1px solid #1f2f44;
+    padding: 0 5px;
+    gap: 4px;
+  }
+  .hero-body .try button svg {
+    width: 12px;
+    height: 12px;
+  }
+  .manual-shelf.paper {
+    padding: 15px;
+    margin: 12px 0;
+  }
+  .manual-shelf .manual-line .flex {
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .manual-shelf .quietlink {
+    overflow-wrap: anywhere;
+    min-width: 0;
+  }
+  .selected > button {
+    font-size: 13px;
+    min-height: 36px;
+    text-align: left;
+    overflow-wrap: anywhere;
+  }
+  #root .canvas:has(> .tray) {
+    padding-bottom: calc(var(--phone-dock) + 120px);
+  }
+  body:has(.tray) .toast {
+    bottom: calc(var(--phone-dock) + 86px);
+  }
+  .tray {
+    width: calc(100% - 2 * var(--gutter));
+    bottom: calc(var(--phone-dock) + 8px);
+    z-index: 20;
+    gap: 8px;
+    padding: 8px 10px;
+  }
+  .tray .selected {
+    min-width: 0;
+    flex: 1;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin: 0;
+  }
+  .tray .selected button {
+    flex: none;
+    max-width: 180px;
+  }
+  .tray .primary {
+    flex-shrink: 0;
+    padding-inline: 12px;
+  }
+  .toast {
+    max-width: calc(100% - 28px);
+    width: max-content;
+    bottom: calc(var(--phone-dock) + 14px);
+    font-size: 14px;
+    z-index: 40;
+  }
+  .sheet,
+  dialog.sheet-wide {
+    width: min(100%, 680px);
+    max-width: 100%;
+    max-height: 92vh;
+    max-height: 92dvh;
+    overscroll-behavior: contain;
+  }
+  .sheet header {
+    gap: 10px;
+    padding: 8px 12px 8px 18px;
+  }
+  .sheet header .icon {
+    min-width: 42px;
+    min-height: 42px;
+    flex-shrink: 0;
+  }
+  .sheet .pad {
+    padding: 18px var(--gutter) calc(22px + env(safe-area-inset-bottom, 0px));
+    min-width: 0;
+  }
+  .sheet .pad h1 {
+    font-size: 24px;
+  }
+  .sheet :is(.fields, .fields > *, .pad > .flex, .pad > .flex > *) {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .sheet .pad > .flex {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .sheet p {
+    font-size: 14px;
+  }
+  .sheet .quota-panel .guest-line {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .sheet .quota-panel .guest-quota {
+    flex-basis: 100%;
+    font-size: 14px;
+  }
+  .sheet .quota-panel .guest-refresh {
+    margin-left: auto;
+  }
+  .sheet .quota-panel .guest-line > span {
+    order: -2;
+  }
+  .sheet .quota-panel .guest-refresh {
+    order: -1;
+  }
+  .sheet .quota-panel .guest-access p {
+    font-size: 14px;
+    color: #adbfd7;
+  }
+  .sheet .pad > input:first-child {
+    min-height: 46px;
+  }
+  .sheet :is(input[type='checkbox'], input[type='radio']) {
+    width: 19px;
+    height: 19px;
+  }
+}
+@media (max-width: 680px) {
+  dialog.sheet {
+    position: fixed;
+    inset: auto 0 0;
+    margin: 0 auto;
+    border-radius: 22px 22px 0 0;
+    overflow-y: auto;
+    padding: 0;
+  }
+  .hero-body .orbit-label {
+    min-height: 29px;
+  }
+}
+@media (min-width: 601px) and (max-width: 900px) {
+  .hero .hero-body {
+    padding-top: 28px;
+  }
+  .hero .hero-body h1 {
+    margin-block: 16px;
+  }
+  .hero .lens-field canvas {
+    left: 78%;
+    top: 116px;
+  }
+  .hero-body .try {
+    justify-content: flex-start;
+    gap: 10px;
+  }
+  .hero-body .try > span {
+    display: inline;
+  }
+  .hero-body .try button {
+    flex: none;
+    padding: 0 14px;
+  }
+  .askbox .condition {
+    grid-template-columns: 1fr 1fr;
+  }
+  .askbox .ask-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .askbox .choose {
+    width: 230px;
+  }
+  .askbox .rd-mic {
+    margin-left: auto;
+    order: 2;
+  }
+  .askbox .launch {
+    order: 3;
+    flex: 1;
+    max-width: 215px;
+  }
+  .ask-actions:has(.icon) .ask-options {
+    margin-right: 0;
+  }
+  .askbox .rd-voice-msg {
+    order: 4;
+  }
+  .askbox .public-catalogue {
+    order: 5;
+    flex-basis: 100%;
+  }
+}
+@media (max-width: 365px) {
+  .zen-logo {
+    font-size: 18px;
+    gap: 3px;
+  }
+  .zen-logo img {
+    width: 26px;
+  }
+  .zen-utils .signal {
+    font-size: 11px;
+    margin-right: 0;
+  }
+  .hero-body .orbit-label {
+    font-size: 10.5px;
+    gap: 4px;
+  }
+  .hero-body .try button {
+    font-size: 12.5px;
+  }
+  .hero-body .try button svg {
+    display: none;
+  }
+  .phone-privacy {
+    font-size: 11.5px;
+    gap: 3px;
+  }
+  .hero .hero-body .askbox {
+    padding: 11px;
+  }
+  .askbox .subtle,
+  .askbox .choose .mode {
+    font-size: 13px;
+  }
+  .askbox .launch {
+    font-size: 15px;
+    gap: 5px;
+  }
+  .ask-actions:has(.icon) .ask-options {
+    margin-right: 36px;
+  }
+}
+
+@media (max-width: 600px) and (max-height: 700px) {
+  .hero .hero-body {
+    padding-top: 10px;
+  }
+  .hero .hero-body h1 {
+    margin-block: 5px 7px;
+  }
+  .hero .lens-field canvas {
+    top: 70px;
+  }
+  .hero .hero-body .askbox > textarea {
+    min-height: 56px;
+    height: 60px;
+  }
+  .askbox .public-catalogue {
+    min-height: 30px;
+  }
+}
+@media (max-width: 900px) and (orientation: landscape) {
+  :root {
+    --gutter: max(
+      4.35vw,
+      env(safe-area-inset-left),
+      env(safe-area-inset-right)
+    );
+  }
+}
+@media (max-width: 900px) and (max-height: 510px) {
+  :root {
+    --bar: 48px;
+    --phone-dock: calc(46px + env(safe-area-inset-bottom, 0px));
+  }
+  .phone-dock a {
+    flex-direction: row;
+    gap: 7px;
+  }
+  .hero .hero-body {
+    padding-top: 7px;
+  }
+  .hero .hero-body h1 {
+    font-size: 31px;
+    margin: 6px 0;
+  }
+  .hero .lens-field canvas {
+    top: 68px;
+    width: 320px;
+  }
+  .hero .askbox > textarea,
+  .hero .askbox > textarea:focus {
+    min-height: 54px;
+    height: 54px;
+  }
+}

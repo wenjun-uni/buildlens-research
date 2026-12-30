@@ -1,0 +1,102 @@
+.audio-clip {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  min-width: 0;
+}
+.audio-clip:has(.clip-file, .clip-result) {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  border-radius: 12px;
+  padding: 15px;
+}
+.audio-clip .clip-file {
+  font-size: 15px;
+  font-weight: 550;
+  overflow-wrap: anywhere;
+}
+.clip-original {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+.audio-clip fieldset {
+  padding: 0;
+  border: 0;
+  margin: 0;
+  min-width: 0;
+}
+.audio-clip legend {
+  padding: 0;
+  font-weight: 600;
+}
+.audio-clip legend small {
+  font-weight: 400;
+  margin-left: 8px;
+}
+.clip-wave {
+  display: flex;
+  gap: 1px;
+  height: 50px;
+  align-items: center;
+  margin: 10px 0;
+  border-radius: 7px;
+}
+.clip-wave span {
+  flex: 1;
+  border-radius: 2px;
+  min-width: 0;
+}
+.clip-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px 15px;
+}
+.clip-fields label {
+  font-size: 15px;
+}
+.clip-fields button {
+  font-size: 14px;
+  color: var(--blue);
+  padding: 7px 4px;
+}
+.audio-clip fieldset > .warn {
+  margin: 10px 0;
+}
+.audio-clip fieldset > small {
+  display: block;
+  margin-top: 8px;
+}
+.audio-clip fieldset .clip-note {
+  margin: 10px 0 0;
+  font-size: 15px;
+  color: var(--muted);
+}
+.audio-clip .clip-consent,
+.audio-clip .clip-result {
+  display: grid;
+  gap: 11px;
+  grid-template-columns: minmax(0, 1fr);
+  margin-top: 12px;
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+}
+.audio-clip .clip-consent p {
+  margin: 0;
+}
+.clip-consent button,
+.clip-result button {
+  justify-self: start;
+}
+@media (max-width: 600px) {
+  .audio-clip:has(.clip-file, .clip-result) {
+    padding: 12px;
+  }
+  .clip-fields {
+    gap: 7px;
+  }
+  .clip-fields button {
+    font-size: 13px;
+  }
+}

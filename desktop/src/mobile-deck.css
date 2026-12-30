@@ -1,0 +1,226 @@
+@media (max-width: 900px) {
+  /* The visible edge of the next card invites a swipe. Native scrolling
+     preserves vertical movement and cancels taps when a swipe starts. */
+  .homebody .bl-deck,
+  .homebody .matches {
+    --card-width: min(86%, 360px);
+  }
+  .homebody .bl-deck {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr) 42px 42px;
+    align-items: center;
+    gap: 8px;
+    margin: 14px auto 20px;
+  }
+  .bl-deck-head,
+  .bl-deck-controls {
+    display: contents;
+  }
+  .bl-deck-head h2 {
+    font-size: 19px;
+    grid-area: 1 / 1;
+  }
+  .bl-deck-head > a {
+    min-height: 42px;
+    justify-self: start;
+    grid-area: 1 / 2;
+    white-space: nowrap;
+  }
+  .bl-deck-controls button {
+    width: 42px;
+    height: 42px;
+    touch-action: manipulation;
+  }
+  .bl-deck-controls button.bl-deck-next {
+    grid-area: 1 / 3 / 2 / 5;
+    justify-self: end;
+    padding: 0 13px;
+    gap: 6px;
+    margin: 0;
+    white-space: nowrap;
+    border-radius: 22px;
+  }
+  .bl-deck-prev {
+    grid-area: 3 / 3;
+  }
+  .bl-deck-forward {
+    grid-area: 3 / 4;
+  }
+  .bl-deck-rail {
+    grid-area: 2 / 1 / 3 / -1;
+    min-width: 0;
+    touch-action: auto;
+    cursor: default;
+    animation: none;
+    perspective: none;
+  }
+  .bl-deck-group,
+  .bl-deck-group[data-count='4'],
+  .matches .match-grid {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    touch-action: auto;
+    transform: none;
+    transform-style: flat;
+  }
+  .bl-deck-group::-webkit-scrollbar,
+  .matches .match-grid::-webkit-scrollbar {
+    display: none;
+  }
+  .bl-deck-group .bl-deck-card,
+  .matches .match-grid .manual-line {
+    flex: 0 0 var(--card-width);
+    min-width: 0;
+    scroll-snap-align: start;
+    border-radius: 16px;
+    box-shadow: none;
+  }
+  .bl-deck-group .bl-deck-card:last-child,
+  .matches .match-grid .manual-line:last-child {
+    scroll-snap-align: end;
+  }
+  .bl-deck-rail:not([data-dragging]) .bl-deck-card:hover {
+    transform: none;
+  }
+  .bl-deck-card .bl-deck-open {
+    --bl-pad: 16px;
+    min-height: 0;
+    height: 100%;
+    padding-bottom: 0;
+  }
+  .bl-deck-open canvas {
+    width: min(31%, 82px);
+    top: 2px;
+    right: 4%;
+  }
+  .bl-deck-open .bl-deck-label,
+  .bl-deck-open strong {
+    max-width: 66%;
+  }
+  .bl-deck-open strong {
+    font-size: 20px;
+    margin: 6px 0 0;
+  }
+  .bl-deck-open .bl-deck-copy {
+    margin: 18px 0 11px;
+    min-height: 3.1em;
+    font-size: 14px;
+    line-height: 1.55;
+  }
+  .bl-deck .bl-deck-meta {
+    min-height: 46px;
+    padding-top: 0;
+  }
+  .bl-deck-card .bl-deck-save {
+    width: 44px;
+    height: 44px;
+    bottom: 1px;
+    right: 3px;
+  }
+  .bl-deck-card .bl-deck-save svg {
+    width: 18px;
+    height: 18px;
+  }
+  .bl-deck-info {
+    grid-area: 3 / 1 / 4 / 3;
+    flex-direction: column;
+    align-items: start;
+    margin: 0;
+  }
+  .bl-deck-info .bl-deck-hint {
+    display: none;
+  }
+  .bl-deck-info > span.bl-deck-warning {
+    display: block;
+    color: var(--rust);
+  }
+  .bl-deck-progress {
+    flex-wrap: wrap;
+    line-height: 1.5;
+    color: var(--bl-dim);
+  }
+  .bl-deck-progress > * + *::before {
+    margin: 0 6px;
+  }
+  .bl-deck-progress button {
+    min-height: 42px;
+  }
+
+  .homebody section.matches {
+    margin: 12px 0 22px;
+  }
+  .homebody .matches > .flex {
+    flex-wrap: wrap;
+    gap: 3px 10px;
+    margin-bottom: 10px;
+  }
+  .matches > .flex h2 {
+    font-size: 18px;
+    gap: 6px;
+  }
+  .matches .match-grid .manual-line {
+    margin: 0;
+    padding: 14px 15px 5px;
+    overflow-wrap: anywhere;
+  }
+  .matches .match-title {
+    width: 100%;
+    font-size: 16px;
+    margin: 2px 0 0;
+    min-height: 42px;
+    line-height: 1.4;
+  }
+  .matches .manual-line p {
+    line-height: 1.55;
+    margin: 0 0 3px;
+  }
+  .matches .basis {
+    padding-block: 5px 9px;
+    max-height: 6.3em;
+    overflow: auto;
+  }
+  .matches .manual-line > .flex {
+    flex-wrap: wrap;
+    padding: 0;
+    gap: 0 8px;
+  }
+  .matches .manual-line .quietlink,
+  .matches .manual-line .subtle {
+    min-height: 44px;
+    padding: 0;
+    font-size: 14px;
+  }
+  .homebody .manual-shelf.paper {
+    padding: 15px;
+    overflow-wrap: anywhere;
+  }
+  .homebody .manual-shelf .manual-line > .flex {
+    align-items: start;
+    gap: 12px;
+  }
+  .homebody .manual-shelf .manual-line .quietlink {
+    min-width: 0;
+    min-height: 42px;
+    line-height: 1.6;
+  }
+  .homebody .manual-shelf .manual-line .subtle {
+    flex: none;
+    min-height: 42px;
+    padding-inline: 0;
+  }
+}
+@media (min-width: 660px) and (max-width: 900px) {
+  .homebody .bl-deck,
+  .homebody .matches {
+    --card-width: 44%;
+  }
+}
+@media (max-width: 400px) {
+  .bl-deck-progress > span:nth-child(3) {
+    display: none;
+  }
+}
